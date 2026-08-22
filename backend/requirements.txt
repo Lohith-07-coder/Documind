@@ -6,4 +6,8 @@ pytest>=7.0.0
 httpx>=0.24.0
 pymupdf>=1.23.0
 python-multipart>=0.0.6
+sentence-transformers>=2.2.2
+faiss-cpu>=1.7.4
+numpy>=1.24.0
+
 

@@ -2,7 +2,7 @@
 
 AI Knowledge Assistant using Retrieval-Augmented Generation (RAG).
 
-DocuMind is an intelligent document assistant built to allow users to upload complex PDF documents, extract structured text, and eventually ask natural-language questions with accurate, grounded responses backed by page-level source citations.
+DocuMind is an intelligent document assistant built to allow users to upload complex PDF documents, extract structured text, chunk text with page-level metadata, generate 384-dimensional dense vector embeddings, index vectors in FAISS, and perform top-$k$ semantic similarity search.
 
 ---
 
@@ -10,7 +10,9 @@ DocuMind is an intelligent document assistant built to allow users to upload com
 
 * **Phase 1 — Project Foundation:** ✅ COMPLETE
 * **Phase 2 — PDF Ingestion & Text Extraction:** ✅ COMPLETE
-* **Phases 3 to 10 — RAG Pipeline, Retrieval, Evaluation & UI Polish:** ⬜ PLANNED
+* **Phase 3 — Chunking & Metadata:** ✅ COMPLETE
+* **Phase 4 — Embeddings & FAISS Vector Search:** ✅ COMPLETE
+* **Phases 5 to 10 — RAG LLM Generation, Hybrid Retrieval, Reranking & Deployment:** ⬜ PLANNED
 
 ---
 
@@ -20,6 +22,8 @@ DocuMind is an intelligent document assistant built to allow users to upload com
 Frontend:       React 18 + Vite (Vanilla CSS)
 Backend:        Python 3.10+ + FastAPI (Uvicorn)
 PDF Parsing:    PyMuPDF (fitz)
+Embeddings:     SentenceTransformers (all-MiniLM-L6-v2, d=384)
+Vector Store:   FAISS (IndexFlatIP with metadata & disk persistence)
 API Protocol:   REST API (JSON)
 Testing:        Pytest + TestClient
 Containerization: Docker + Docker Compose
@@ -27,9 +31,7 @@ Containerization: Docker + Docker Compose
 
 ---
 
-## System Architecture
-
-### Current Workflow (Phases 1 & 2 — Implemented)
+## Active System Architecture (Phases 1, 2, 3 & 4)
 
 ```text
 React Frontend (Vite)
@@ -38,50 +40,29 @@ FastAPI Backend (Uvicorn)
       ↓
 PDF Upload Validation (Format, MIME, Size < 20MB)
       ↓
-PyMuPDF Text Extractor
+PyMuPDF Text Extractor (Page-by-page text parsing)
       ↓
-Page-by-Page Text & Metadata Extraction
+Token-Aware Text Chunker (500 chars / 50 overlap, page metadata binding)
       ↓
-Structured JSON Response (UUID, metadata, page text)
+SentenceTransformers Embedder (all-MiniLM-L6-v2, 384-dim normalized dense vectors)
       ↓
-React UI Text Preview & System Health Indicator
-```
-
-### Planned RAG Architecture (Phases 3 to 10 — Future)
-
-```text
-PDF Document
- ↓
-Page Extraction (PyMuPDF)
- ↓
-Semantic Text Chunking
- ↓
-Dense Vector Embeddings & BM25 Sparse Indexing
- ↓
-Vector Store (FAISS) + BM25 Lexical Search
- ↓
-Reciprocal Rank Fusion (RRF)
- ↓
-Cross-Encoder Reranking
- ↓
-Top Relevant Context Chunks
- ↓
-LLM Answer Generation
- ↓
-Grounded Answer + Page-Level Source Citations
+FAISS Vector Index (IndexFlatIP inner product / cosine similarity, persisted to data/vector_store)
+      ↓
+Semantic Vector Search Endpoint (POST /api/search) & React Search Debugging UI
 ```
 
 ---
 
 ## Current Functionality
 
-* **PDF Ingestion:** Upload PDF files via drag-and-drop or file dialog.
-* **Payload Validation:** Enforces PDF extension checks, MIME type verification, file integrity checks, and a 20MB maximum size limit.
+* **PDF Ingestion & Processing:** Upload PDF files via drag-and-drop or file dialog with validation (extension, MIME, < 20MB).
 * **Page-by-Page Extraction:** Parses PDF streams in memory using PyMuPDF (`fitz`), preserving 1-indexed page numbers.
-* **Document Identification:** Generates unique `UUIDv4` identifiers for each processed document.
-* **Image/Scanned PDF Handling:** Detects PDFs with no extractable text stream and returns status `no_text_found` with explanatory feedback.
-* **Interactive Frontend:** Displays connection health, document summary metadata, and collapsible page text previews.
-* **Automated Unit Tests:** Pytest suite testing valid uploads, non-PDF rejections, size limits, corrupted PDFs, scanned PDFs, and multi-page documents.
+* **Token-Aware Chunking:** Splits text into uniform semantic chunks (`CHUNK_SIZE=500`, `CHUNK_OVERLAP=50`) while binding document IDs and all spanned page numbers (`page_numbers: List[int]`).
+* **Dense Vector Embeddings:** Encodes text chunks and search queries using `sentence-transformers/all-MiniLM-L6-v2` into 384-dimensional $L_2$-normalized float32 vectors.
+* **FAISS Vector Indexing & Persistence:** Stores vectors in FAISS `IndexFlatIP` (inner product = cosine similarity on normalized vectors), maintains metadata mappings, and persists index binaries and JSON metadata to `data/vector_store/`.
+* **Semantic Search API:** `POST /api/search` accepts natural language queries and `top_k` parameter, returning top semantically relevant chunks with similarity scores.
+* **Interactive Frontend Debugger:** React dashboard component rendering connection health, document upload summary, page previews, and a live Semantic Search debugging interface.
+* **Automated Unit & Integration Tests:** Pytest test suite (`test_health.py`, `test_documents.py`, `test_chunking.py`, `test_embeddings.py`, `test_vector_search.py`, `test_integration.py`).
 
 ---
 
@@ -105,8 +86,8 @@ Full project documentation is available in the `docs/` directory:
 | :--- | :--- | :---: |
 | **Phase 1** | Project Foundation (FastAPI + React + Health Verification) | ✅ Complete |
 | **Phase 2** | PDF Ingestion & Text Extraction (PyMuPDF + Validation + UI) | ✅ Complete |
-| **Phase 3** | Chunking Strategy & Metadata Binding | ⬜ Planned |
-| **Phase 4** | Embeddings + Vector Search (FAISS Indexing) | ⬜ Planned |
+| **Phase 3** | Chunking Strategy & Metadata Binding (TextChunker + Page Tracking) | ✅ Complete |
+| **Phase 4** | Embeddings + Vector Search (all-MiniLM-L6-v2 + FAISS + /api/search) | ✅ Complete |
 | **Phase 5** | Basic RAG Pipeline (LLM Context Answer Generation) | ⬜ Planned |
 | **Phase 6** | Hybrid Retrieval (Vector Search + BM25 + RRF) | ⬜ Planned |
 | **Phase 7** | Cross-Encoder Re-ranking | ⬜ Planned |
@@ -187,7 +168,7 @@ Full project documentation is available in the `docs/` directory:
 Execute the automated test suite from the root directory:
 
 ```bash
-pytest
+backend\venv\Scripts\python.exe -m pytest
 ```
 
 ---

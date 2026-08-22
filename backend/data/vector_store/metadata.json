@@ -1,0 +1,101 @@
+{
+  "dimension": 384,
+  "total_chunks": 7,
+  "id_to_metadata": {
+    "0": {
+      "chunk_id": "72ff858b-71bd-40c4-86b8-ba53f0d311d7_chunk_0001",
+      "document_id": "72ff858b-71bd-40c4-86b8-ba53f0d311d7",
+      "document_name": "ATS_resume.pdf",
+      "page_numbers": [
+        1
+      ],
+      "chunk_index": 1,
+      "text": "Lohith M\n+91-9741890336 | lohithm193@gmail.com | linkedin.com | github.com\nEducation\nB.M.S. College of Engineering\nBengaluru, India\nBachelor of Engineering in Artificial Intelligence & Machine Learning; CGPA: 8.54/10.0\nAug 2024 \u2013 Nov 2027\nGovernment Polytechnic Turuvekere\nTuruvekere, India\nDiploma in Computer Science & Engineering; CGPA: 9.5/10.0\nGraduated 2024\nTechnical Skills\nLanguages: Python, Java, SQL\nFrameworks & Libraries: TensorFlow, OpenCV, NumPy, Pandas, Scikit-learn, Tkinter, PyGame",
+      "start_char": 0,
+      "end_char": 499
+    },
+    "1": {
+      "chunk_id": "72ff858b-71bd-40c4-86b8-ba53f0d311d7_chunk_0002",
+      "document_id": "72ff858b-71bd-40c4-86b8-ba53f0d311d7",
+      "document_name": "ATS_resume.pdf",
+      "page_numbers": [
+        1
+      ],
+      "chunk_index": 2,
+      "text": "nCV, NumPy, Pandas, Scikit-learn, Tkinter, PyGame\nTools & Technologies: Git, Linux, MySQL, Excel, Data Visualization\nCore Competencies: Machine Learning, Computer Vision, NLP, Data Structures & Algorithms, Statistical Analysis\nExperience\nData Analyst Intern\nJan 2024 \u2013 Apr 2024\nEmmvee Solar Systems Pvt. Ltd.\nDabaspet, Bengaluru\n\u2022 Conducted comprehensive data analysis on solar energy datasets to identify trends and optimize operational\nefficiency",
+      "start_char": 449,
+      "end_char": 898
+    },
+    "2": {
+      "chunk_id": "72ff858b-71bd-40c4-86b8-ba53f0d311d7_chunk_0003",
+      "document_id": "72ff858b-71bd-40c4-86b8-ba53f0d311d7",
+      "document_name": "ATS_resume.pdf",
+      "page_numbers": [
+        1
+      ],
+      "chunk_index": 3,
+      "text": "entify trends and optimize operational\nefficiency\n\u2022 Performed data cleaning, preprocessing, and transformation on large datasets using Python and SQL\n\u2022 Automated repetitive reporting tasks using Python scripts, reducing manual effort by 40% and improving accuracy\nProjects\nSentrimail \u2013 AI Complaint Response System | Python, NLP, Machine Learning, Email Processing\nGitHub\n\u2217Built an AI-powered email security system to detect and classify phishing, spam, and malicious emails",
+      "start_char": 848,
+      "end_char": 1323
+    },
+    "3": {
+      "chunk_id": "72ff858b-71bd-40c4-86b8-ba53f0d311d7_chunk_0004",
+      "document_id": "72ff858b-71bd-40c4-86b8-ba53f0d311d7",
+      "document_name": "ATS_resume.pdf",
+      "page_numbers": [
+        1
+      ],
+      "chunk_index": 4,
+      "text": "and classify phishing, spam, and malicious emails\n\u2217Implemented NLP-based text analysis and machine learning classifiers to identify threats with high accuracy\n\u2217Designed end-to-end pipeline for email parsing, feature extraction, and real-time threat detection\n\u2217Developed scalable architecture suitable for integration with enterprise email workflows\nWebsite Summarizer | Python, NLP, Web Scraping, Text Processing\nGitHub",
+      "start_char": 1273,
+      "end_char": 1693
+    },
+    "4": {
+      "chunk_id": "72ff858b-71bd-40c4-86b8-ba53f0d311d7_chunk_0005",
+      "document_id": "72ff858b-71bd-40c4-86b8-ba53f0d311d7",
+      "document_name": "ATS_resume.pdf",
+      "page_numbers": [
+        1
+      ],
+      "chunk_index": 5,
+      "text": "Python, NLP, Web Scraping, Text Processing\nGitHub\n\u2217Engineered an NLP-based system to extract and summarize website content into concise, readable formats\n\u2217Implemented text scraping, cleaning, and summarization pipelines handling noisy web data with 85% accuracy\n\u2217Designed scalable architecture for real-world applications including news aggregation and content analysis\nEdge-Based Image Animation | OpenCV, Python, Computer Vision, Image Processing\nGitHub",
+      "start_char": 1643,
+      "end_char": 2099
+    },
+    "5": {
+      "chunk_id": "72ff858b-71bd-40c4-86b8-ba53f0d311d7_chunk_0006",
+      "document_id": "72ff858b-71bd-40c4-86b8-ba53f0d311d7",
+      "document_name": "ATS_resume.pdf",
+      "page_numbers": [
+        1
+      ],
+      "chunk_index": 6,
+      "text": "Python, Computer Vision, Image Processing\nGitHub\n\u2217Built a computer vision application using OpenCV to detect edges and generate animated visual effects\n\u2217Implemented Canny edge detection and morphological transformations for real-time image processing\n\u2217Optimized algorithm performance achieving 30 FPS processing speed on standard hardware\nAchievements & Leadership\nDCET Rank: Secured Rank 527 in DCET (Diploma Common Entrance Test) conducted by KEA (Karnataka\nExaminations Authority)",
+      "start_char": 2049,
+      "end_char": 2534
+    },
+    "6": {
+      "chunk_id": "72ff858b-71bd-40c4-86b8-ba53f0d311d7_chunk_0007",
+      "document_id": "72ff858b-71bd-40c4-86b8-ba53f0d311d7",
+      "document_name": "ATS_resume.pdf",
+      "page_numbers": [
+        1
+      ],
+      "chunk_index": 7,
+      "text": "nducted by KEA (Karnataka\nExaminations Authority)\nCollege Topper: Diploma college topper with 9.5 CGPA in Computer Science & Engineering\nCodeChef Rating: Achieved 500+ difficulty rating demonstrating competitive programming proficiency\nHackathon Leadership: Led teams in multiple hackathon events, coordinating technical strategy and project\ndelivery\nProblem Solving: Strong foundation in Data Structures & Algorithms with focus on optimization and scalability",
+      "start_char": 2484,
+      "end_char": 2944
+    }
+  },
+  "doc_to_faiss_ids": {
+    "72ff858b-71bd-40c4-86b8-ba53f0d311d7": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  }
+}

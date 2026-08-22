@@ -11,9 +11,10 @@ This document outlines the multi-phase implementation roadmap for **DocuMind**. 
 ```text
 Phase 1 — Project Foundation                        ✅ COMPLETED
 Phase 2 — PDF Ingestion & Text Extraction           ✅ COMPLETED
-Phase 3 — Chunking & Metadata                       ⬜ PLANNED
-Phase 4 — Embeddings + Vector Search                ⬜ PLANNED
+Phase 3 — Chunking & Metadata                       ✅ COMPLETED
+Phase 4 — Embeddings + Vector Search                ✅ COMPLETED
 Phase 5 — Basic RAG                                 ⬜ PLANNED
+
 Phase 6 — Hybrid Retrieval                          ⬜ PLANNED
 Phase 7 — Cross-Encoder Re-ranking                  ⬜ PLANNED
 Phase 8 — Evaluation                                ⬜ PLANNED
@@ -56,31 +57,33 @@ Phase 10 — Production UI + Deployment                ⬜ PLANNED
 
 ---
 
-### Phase 3 — Chunking & Metadata ⬜ PLANNED
+### Phase 3 — Chunking & Metadata ✅ COMPLETED
 * **Goal:** Implement semantic text chunking with metadata preservation.
 * **Why It Exists:** LLM context windows and embedding models require manageable, semantically coherent text segments rather than entire pages.
 * **Main Tasks:**
-  * Implement chunking service (e.g., recursive character or sliding window splitter).
-  * Configure chunk size (e.g., 500 characters) and chunk overlap (e.g., 50 characters).
-  * Attach metadata to each chunk (`document_id`, `page_number`, `chunk_id`, `chunk_index`).
-* **Expected Output:** Endpoint or pipeline converting page arrays into structured chunk lists.
+  * Implement chunking service (`app/chunking/chunker.py`).
+  * Configure chunk size (`CHUNK_SIZE=500`) and chunk overlap (`CHUNK_OVERLAP=50`).
+  * Attach metadata to each chunk (`document_id`, `document_name`, `page_numbers`, `chunk_id`, `chunk_index`).
+* **Expected Output:** Structured chunk lists with page tracking metadata.
 * **Dependencies:** Phase 2 complete.
-* **Testing Requirements:** Unit tests verifying chunk overlap, boundary preservation, and metadata propagation.
+* **Testing Requirements:** Unit tests verifying chunk overlap, boundary preservation, multi-page spanning, and metadata propagation (`tests/test_chunking.py`).
 * **Definition of Done:** Chunking module correctly processes extracted document text into validated chunk payloads.
 
 ---
 
-### Phase 4 — Embeddings + Vector Search ⬜ PLANNED
-* **Goal:** Generate vector embeddings and index them in a vector store for semantic similarity search.
+### Phase 4 — Embeddings + Vector Search ✅ COMPLETED
+* **Goal:** Generate dense vector embeddings using SentenceTransformers `all-MiniLM-L6-v2` and index them in FAISS vector store for semantic similarity search.
 * **Why It Exists:** Enables conceptual search so user questions match document passages even without identical keywords.
 * **Main Tasks:**
-  * Integrate embedding model (e.g., SentenceTransformers `all-MiniLM-L6-v2` or API-based embeddings).
-  * Integrate vector store (e.g., FAISS index or Chroma DB).
-  * Build ingestion indexing workflow and similarity search query route (`POST /api/query/vector`).
-* **Expected Output:** Vector index storing chunk embeddings with cosine similarity retrieval.
+  * Integrate embedding model (`app/embeddings/embedder.py` with `all-MiniLM-L6-v2`, 384-dim).
+  * Integrate FAISS vector store (`app/retrieval/vector_store.py` with `IndexFlatIP` and disk persistence).
+  * Build ingestion indexing workflow and similarity search query route (`POST /api/search`).
+  * Build React Semantic Search debugging component (`SemanticSearch.jsx`).
+* **Expected Output:** FAISS vector index storing normalized chunk embeddings with cosine similarity retrieval.
 * **Dependencies:** Phase 3 complete.
-* **Testing Requirements:** Tests asserting top-$k$ nearest neighbor retrieval for target test queries.
+* **Testing Requirements:** Unit and integration tests asserting top-$k$ nearest neighbor retrieval (`tests/test_embeddings.py`, `tests/test_vector_search.py`, `tests/test_integration.py`).
 * **Definition of Done:** Vector store retrieves top relevant chunks for a given query vector.
+
 
 ---
 

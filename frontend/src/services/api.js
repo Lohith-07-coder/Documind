@@ -45,7 +45,7 @@ export async function checkHealth() {
 }
 
 /**
- * Upload a PDF document for text extraction
+ * Upload a PDF document for text extraction, chunking, embedding, and indexing
  * @param {File} file - PDF File object to upload
  * @returns {Promise<{success: boolean, data?: object, error?: string}>}
  */
@@ -86,3 +86,55 @@ export async function uploadDocument(file) {
   }
 }
 
+/**
+ * Execute semantic vector search over indexed document chunks
+ * @param {string} query - Natural language search query
+ * @param {number} [topK=5] - Number of top results to retrieve
+ * @param {string} [documentId=null] - Optional document filter ID
+ * @returns {Promise<{success: boolean, data?: object, error?: string}>}
+ */
+export async function searchDocuments(query, topK = 5, documentId = null) {
+  try {
+    const payload = {
+      query,
+      top_k: topK,
+    };
+    if (documentId) {
+      payload.document_id = documentId;
+    }
+
+    const response = await fetch(`${API_BASE_URL}/api/search`, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'Accept': 'application/json',
+      },
+      body: JSON.stringify(payload),
+    });
+
+    let resData;
+    try {
+      resData = await response.json();
+    } catch {
+      resData = null;
+    }
+
+    if (!response.ok) {
+      const errorMessage = resData?.detail || `HTTP ${response.status}: ${response.statusText || 'Search failed'}`;
+      return {
+        success: false,
+        error: errorMessage,
+      };
+    }
+
+    return {
+      success: true,
+      data: resData,
+    };
+  } catch (error) {
+    return {
+      success: false,
+      error: error.message || 'Network error during search',
+    };
+  }
+}

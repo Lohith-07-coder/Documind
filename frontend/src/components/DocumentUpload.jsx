@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { uploadDocument } from '../services/api';
 
-export function DocumentUpload() {
+export function DocumentUpload({ onDocumentIndexed }) {
   const [selectedFile, setSelectedFile] = useState(null);
   const [uploadState, setUploadState] = useState('idle'); // 'idle' | 'uploading' | 'processing' | 'success' | 'error'
   const [uploadResult, setUploadResult] = useState(null);
@@ -33,7 +33,6 @@ export function DocumentUpload() {
     setErrorMessage(null);
     setUploadState('uploading');
 
-    // Slight delay for upload vs processing state transition for visual feedback
     const uploadTimer = setTimeout(() => {
       setUploadState('processing');
     }, 400);
@@ -44,11 +43,15 @@ export function DocumentUpload() {
     if (result.success) {
       setUploadState('success');
       setUploadResult(result.data);
+      if (onDocumentIndexed) {
+        onDocumentIndexed(result.data);
+      }
     } else {
       setUploadState('error');
       setErrorMessage(result.error || 'Failed to upload document.');
     }
   };
+
 
   const handleReset = () => {
     setSelectedFile(null);
@@ -205,11 +208,20 @@ export function DocumentUpload() {
                 <span className="meta-val">{uploadResult.extracted_pages}</span>
               </div>
               <div className="meta-row">
+                <span className="meta-key">Chunks Created:</span>
+                <span className="meta-val">{uploadResult.chunks_created || 0}</span>
+              </div>
+              <div className="meta-row">
+                <span className="meta-key">Vectors Indexed:</span>
+                <span className="meta-val">{uploadResult.embeddings_created || 0}</span>
+              </div>
+              <div className="meta-row">
                 <span className="meta-key">Status:</span>
-                <span className="meta-val" style={{ color: uploadResult.status === 'processed' ? '#34d399' : '#fbbf24' }}>
+                <span className="meta-val" style={{ color: uploadResult.status === 'indexed' || uploadResult.status === 'processed' ? '#34d399' : '#fbbf24' }}>
                   {uploadResult.status}
                 </span>
               </div>
+
             </div>
 
             {/* View Mode Tabs */}

@@ -1,0 +1,126 @@
+{
+  "benchmark_name": "DocuMind Semantic Retrieval Baseline (Phase 4)",
+  "total_items": 15,
+  "items": [
+    {
+      "id": "EVAL-001",
+      "question": "What framework is used for backend REST API in DocuMind?",
+      "expected_document": "srs_specification.pdf",
+      "expected_page": 1,
+      "expected_chunk_id": "srs_p1_c01",
+      "expected_keywords": ["FastAPI", "REST", "backend"]
+    },
+    {
+      "id": "EVAL-002",
+      "question": "How does DocuMind extract text page-by-page from PDFs?",
+      "expected_document": "architecture_spec.pdf",
+      "expected_page": 2,
+      "expected_chunk_id": "arch_p2_c01",
+      "expected_keywords": ["PyMuPDF", "fitz", "page-by-page"]
+    },
+    {
+      "id": "EVAL-003",
+      "question": "What vector database is used for storing dense chunk embeddings?",
+      "expected_document": "rag_design.pdf",
+      "expected_page": 3,
+      "expected_chunk_id": "rag_p3_c02",
+      "expected_keywords": ["FAISS", "IndexFlatIP", "vector store"]
+    },
+    {
+      "id": "EVAL-004",
+      "question": "What is the maximum file size limit for uploaded PDF documents?",
+      "expected_document": "prd_document.pdf",
+      "expected_page": 2,
+      "expected_chunk_id": "prd_p2_c03",
+      "expected_keywords": ["20MB", "MAX_UPLOAD_SIZE_MB", "file size"]
+    },
+    {
+      "id": "EVAL-005",
+      "question": "Which sentence transformer model generates vector embeddings?",
+      "expected_document": "rag_design.pdf",
+      "expected_page": 4,
+      "expected_chunk_id": "rag_p4_c01",
+      "expected_keywords": ["all-MiniLM-L6-v2", "SentenceTransformer", "384"]
+    },
+    {
+      "id": "EVAL-006",
+      "question": "How does DocuMind handle scanned or image-only PDF files?",
+      "expected_document": "srs_specification.pdf",
+      "expected_page": 4,
+      "expected_chunk_id": "srs_p4_c02",
+      "expected_keywords": ["no_text_found", "scanned", "no extractable text"]
+    },
+    {
+      "id": "EVAL-007",
+      "question": "What is the default chunk size and overlap configuration?",
+      "expected_document": "development_plan.pdf",
+      "expected_page": 3,
+      "expected_chunk_id": "dev_p3_c01",
+      "expected_keywords": ["CHUNK_SIZE=500", "CHUNK_OVERLAP=50"]
+    },
+    {
+      "id": "EVAL-008",
+      "question": "What similarity distance metric is used for vector search?",
+      "expected_document": "rag_design.pdf",
+      "expected_page": 2,
+      "expected_chunk_id": "rag_p2_c02",
+      "expected_keywords": ["Inner Product", "Cosine Similarity", "normalized"]
+    },
+    {
+      "id": "EVAL-009",
+      "question": "How are unique chunk IDs structured?",
+      "expected_document": "srs_specification.pdf",
+      "expected_page": 3,
+      "expected_chunk_id": "srs_p3_c04",
+      "expected_keywords": ["document_id", "chunk_0001", "chunk_index"]
+    },
+    {
+      "id": "EVAL-010",
+      "question": "What endpoint performs semantic vector retrieval?",
+      "expected_document": "api_spec.pdf",
+      "expected_page": 1,
+      "expected_chunk_id": "api_p1_c05",
+      "expected_keywords": ["POST /api/search", "top_k", "SearchQuery"]
+    },
+    {
+      "id": "EVAL-011",
+      "question": "Where is the FAISS vector index persisted on disk?",
+      "expected_document": "architecture_spec.pdf",
+      "expected_page": 4,
+      "expected_chunk_id": "arch_p4_c02",
+      "expected_keywords": ["data/vector_store", "index.faiss", "metadata.json"]
+    },
+    {
+      "id": "EVAL-012",
+      "question": "What frontend framework is used for the user interface?",
+      "expected_document": "prd_document.pdf",
+      "expected_page": 1,
+      "expected_chunk_id": "prd_p1_c02",
+      "expected_keywords": ["React", "Vite", "Vanilla CSS"]
+    },
+    {
+      "id": "EVAL-013",
+      "question": "How does the system preserve page attribution for citations?",
+      "expected_document": "rag_design.pdf",
+      "expected_page": 5,
+      "expected_chunk_id": "rag_p5_c03",
+      "expected_keywords": ["page_numbers", "document_name", "citation"]
+    },
+    {
+      "id": "EVAL-014",
+      "question": "What status is returned when an unsupported file type is uploaded?",
+      "expected_document": "srs_specification.pdf",
+      "expected_page": 5,
+      "expected_chunk_id": "srs_p5_c01",
+      "expected_keywords": ["400 Bad Request", "Unsupported file type"]
+    },
+    {
+      "id": "EVAL-015",
+      "question": "What algorithm will be used in Phase 6 for hybrid search fusion?",
+      "expected_document": "development_plan.pdf",
+      "expected_page": 6,
+      "expected_chunk_id": "dev_p6_c02",
+      "expected_keywords": ["Reciprocal Rank Fusion", "RRF", "BM25"]
+    }
+  ]
+}

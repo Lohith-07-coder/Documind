@@ -1,0 +1,106 @@
+{
+  "dimension": 384,
+  "total_chunks": 6,
+  "id_to_metadata": {
+    "0": {
+      "chunk_id": "391cb20a-5639-4b47-bfaf-9b2b5816770d_chunk_0001",
+      "document_id": "391cb20a-5639-4b47-bfaf-9b2b5816770d",
+      "document_name": "machine_learning.pdf",
+      "page_numbers": [
+        1
+      ],
+      "chunk_index": 1,
+      "text": "Introduction to Machine Learning with DocuMind.",
+      "start_char": 0,
+      "end_char": 47
+    },
+    "1": {
+      "chunk_id": "9e939e92-5d03-4449-8759-48147d9afe35_chunk_0001",
+      "document_id": "9e939e92-5d03-4449-8759-48147d9afe35",
+      "document_name": "architecture_spec.pdf",
+      "page_numbers": [
+        1,
+        2,
+        3
+      ],
+      "chunk_index": 1,
+      "text": "Page 1: Overview of Phase 2 ingestion. Page 2: Deep Dive into PyMuPDF text extraction. Page 3: FastAPI async route validation and status codes.",
+      "start_char": 0,
+      "end_char": 143
+    },
+    "2": {
+      "chunk_id": "8e8a5126-cbad-4a98-b441-8c1c7a12078c_chunk_0001",
+      "document_id": "8e8a5126-cbad-4a98-b441-8c1c7a12078c",
+      "document_name": "rag_architecture_guide.pdf",
+      "page_numbers": [
+        1,
+        2,
+        3
+      ],
+      "chunk_index": 1,
+      "text": "DocuMind uses Retrieval-Augmented Generation (RAG) to ground AI responses in source document context. FAISS provides high performance vector indexing for high dimensional sentence embeddings. PyMuPDF extracts page text cleanly while preserving page number metadata.",
+      "start_char": 0,
+      "end_char": 265
+    },
+    "3": {
+      "chunk_id": "e17d6f05-ef06-4352-ae05-dbe75e68b7be_chunk_0001",
+      "document_id": "e17d6f05-ef06-4352-ae05-dbe75e68b7be",
+      "document_name": "machine_learning.pdf",
+      "page_numbers": [
+        1
+      ],
+      "chunk_index": 1,
+      "text": "Introduction to Machine Learning with DocuMind.",
+      "start_char": 0,
+      "end_char": 47
+    },
+    "4": {
+      "chunk_id": "0ec41493-7d46-4993-b229-6b98c3113aba_chunk_0001",
+      "document_id": "0ec41493-7d46-4993-b229-6b98c3113aba",
+      "document_name": "architecture_spec.pdf",
+      "page_numbers": [
+        1,
+        2,
+        3
+      ],
+      "chunk_index": 1,
+      "text": "Page 1: Overview of Phase 2 ingestion. Page 2: Deep Dive into PyMuPDF text extraction. Page 3: FastAPI async route validation and status codes.",
+      "start_char": 0,
+      "end_char": 143
+    },
+    "5": {
+      "chunk_id": "f9dec71f-39db-4745-b659-0325f82f9836_chunk_0001",
+      "document_id": "f9dec71f-39db-4745-b659-0325f82f9836",
+      "document_name": "rag_architecture_guide.pdf",
+      "page_numbers": [
+        1,
+        2,
+        3
+      ],
+      "chunk_index": 1,
+      "text": "DocuMind uses Retrieval-Augmented Generation (RAG) to ground AI responses in source document context. FAISS provides high performance vector indexing for high dimensional sentence embeddings. PyMuPDF extracts page text cleanly while preserving page number metadata.",
+      "start_char": 0,
+      "end_char": 265
+    }
+  },
+  "doc_to_faiss_ids": {
+    "391cb20a-5639-4b47-bfaf-9b2b5816770d": [
+      0
+    ],
+    "9e939e92-5d03-4449-8759-48147d9afe35": [
+      1
+    ],
+    "8e8a5126-cbad-4a98-b441-8c1c7a12078c": [
+      2
+    ],
+    "e17d6f05-ef06-4352-ae05-dbe75e68b7be": [
+      3
+    ],
+    "0ec41493-7d46-4993-b229-6b98c3113aba": [
+      4
+    ],
+    "f9dec71f-39db-4745-b659-0325f82f9836": [
+      5
+    ]
+  }
+}
