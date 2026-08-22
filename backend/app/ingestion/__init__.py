@@ -1,0 +1,3 @@
+"""
+DocuMind Ingestion Package
+"""

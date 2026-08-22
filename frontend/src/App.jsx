@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useCallback } from 'react';
 import Header from './components/Header';
+import DocumentUpload from './components/DocumentUpload';
 import { checkHealth } from './services/api';
 
 export function App() {
@@ -31,12 +32,12 @@ export function App() {
       <Header status={status} />
 
       <main className="container" style={{ flex: 1 }}>
-        <section style={{ textAlign: 'center', margin: '2.5rem 0' }}>
+        <section style={{ textAlign: 'center', margin: '2.5rem 0 1.5rem 0' }}>
           <h2 style={{ fontSize: '2.25rem', fontWeight: 700, marginBottom: '0.75rem' }}>
-            Phase 1: Project Foundation
+            Phase 2: PDF Ingestion & Text Extraction
           </h2>
           <p style={{ color: 'var(--text-secondary)', maxWidth: '650px', margin: '0 auto', fontSize: '1.05rem' }}>
-            Welcome to DocuMind. The architecture foundation between the React + Vite frontend and FastAPI backend has been configured.
+            Upload PDF documents to FastAPI server. Text is extracted page-by-page using PyMuPDF while preserving metadata.
           </p>
         </section>
 
@@ -109,18 +110,22 @@ export function App() {
             </div>
             <div className="card-body">
               <p style={{ marginBottom: '0.75rem' }}>
-                Phase 1 strictly establishes clean modular foundation. Future phases will introduce RAG pipelines:
+                Phase 2 is now active! Next phases will build upon this extracted document structure:
               </p>
               <ul style={{ paddingLeft: '1.2rem', color: 'var(--text-secondary)', fontSize: '0.875rem', lineHeight: '1.7' }}>
-                <li><strong>Phase 2-3:</strong> PDF Ingestion & Chunking</li>
+                <li><strong>Phase 2 (Active):</strong> PDF Ingestion & Text Extraction</li>
+                <li><strong>Phase 3:</strong> Document Chunking Strategy</li>
                 <li><strong>Phase 4-5:</strong> Embeddings & Vector Search</li>
-                <li><strong>Phase 6-7:</strong> Hybrid Retrieval & Re-ranking</li>
-                <li><strong>Phase 8-10:</strong> Evaluation & Multi-doc Reasoning</li>
+                <li><strong>Phase 6+:</strong> Hybrid Retrieval & Generation</li>
               </ul>
             </div>
           </div>
         </div>
+
+        {/* PDF Ingestion UI Component */}
+        <DocumentUpload />
       </main>
+
 
       <footer className="app-footer">
         DocuMind AI Assistant — Phase 1 Foundation Active

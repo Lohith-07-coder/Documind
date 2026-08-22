@@ -43,3 +43,46 @@ export async function checkHealth() {
     };
   }
 }
+
+/**
+ * Upload a PDF document for text extraction
+ * @param {File} file - PDF File object to upload
+ * @returns {Promise<{success: boolean, data?: object, error?: string}>}
+ */
+export async function uploadDocument(file) {
+  try {
+    const formData = new FormData();
+    formData.append('file', file);
+
+    const response = await fetch(`${API_BASE_URL}/api/documents/upload`, {
+      method: 'POST',
+      body: formData,
+    });
+
+    let resData;
+    try {
+      resData = await response.json();
+    } catch {
+      resData = null;
+    }
+
+    if (!response.ok) {
+      const errorMessage = resData?.detail || `HTTP ${response.status}: ${response.statusText || 'Upload failed'}`;
+      return {
+        success: false,
+        error: errorMessage,
+      };
+    }
+
+    return {
+      success: true,
+      data: resData,
+    };
+  } catch (error) {
+    return {
+      success: false,
+      error: error.message || 'Network error during upload',
+    };
+  }
+}
+
