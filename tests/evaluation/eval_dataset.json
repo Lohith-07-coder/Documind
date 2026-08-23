@@ -1,0 +1,282 @@
+[
+  {
+    "id": "q001",
+    "category": "A_factual",
+    "question": "What is the name of the project?",
+    "document_name": "eval_capstone.pdf",
+    "relevant_page_numbers": [3],
+    "expected_answer": "SentriMail: Intelligent Complaint Management System Using AI and Predictive Analytics"
+  },
+  {
+    "id": "q002",
+    "category": "A_factual",
+    "question": "Who are the team members and authors of the project?",
+    "document_name": "eval_capstone.pdf",
+    "relevant_page_numbers": [3],
+    "expected_answer": "r N, Yash Kumar, and collaborators"
+  },
+  {
+    "id": "q003",
+    "category": "A_factual",
+    "question": "What academic degree is this project report submitted for?",
+    "document_name": "eval_capstone.pdf",
+    "relevant_page_numbers": [1],
+    "expected_answer": "Bachelor of Technology in Computer Science and Engineering"
+  },
+  {
+    "id": "q004",
+    "category": "A_factual",
+    "question": "Which institution and department hosted the project work?",
+    "document_name": "eval_capstone.pdf",
+    "relevant_page_numbers": [1],
+    "expected_answer": "Department of Computer Science and Engineering"
+  },
+  {
+    "id": "q005",
+    "category": "A_factual",
+    "question": "Who is the faculty project advisor?",
+    "document_name": "eval_capstone.pdf",
+    "relevant_page_numbers": [2],
+    "expected_answer": "Dr. A. Sharma"
+  },
+  {
+    "id": "q006",
+    "category": "A_factual",
+    "question": "What is declared in the original work declaration statement?",
+    "document_name": "eval_capstone.pdf",
+    "relevant_page_numbers": [3],
+    "expected_answer": "The project titled SentriMail is an original work carried out by the team."
+  },
+  {
+    "id": "q007",
+    "category": "A_factual",
+    "question": "What primary application domain does SentriMail target?",
+    "document_name": "eval_capstone.pdf",
+    "relevant_page_numbers": [2],
+    "expected_answer": "Intelligent Complaint Management System using AI and predictive analytics"
+  },
+  {
+    "id": "q008",
+    "category": "B_exact_value",
+    "question": "What is the exact annual tuition fee amount specified in the report?",
+    "document_name": "eval_capstone.pdf",
+    "relevant_page_numbers": [5],
+    "expected_answer": "₹25,000"
+  },
+  {
+    "id": "q009",
+    "category": "B_exact_value",
+    "question": "What exact model technology is used for speech recognition?",
+    "document_name": "eval_capstone.pdf",
+    "relevant_page_numbers": [4],
+    "expected_answer": "OpenAI Whisper"
+  },
+  {
+    "id": "q010",
+    "category": "B_exact_value",
+    "question": "What model name is used for sentiment analysis?",
+    "document_name": "eval_capstone.pdf",
+    "relevant_page_numbers": [4],
+    "expected_answer": "DistilBERT"
+  },
+  {
+    "id": "q011",
+    "category": "B_exact_value",
+    "question": "What model name is used for emotion detection?",
+    "document_name": "eval_capstone.pdf",
+    "relevant_page_numbers": [4],
+    "expected_answer": "DistilRoBERTa"
+  },
+  {
+    "id": "q012",
+    "category": "B_exact_value",
+    "question": "What model name is used for response generation?",
+    "document_name": "eval_capstone.pdf",
+    "relevant_page_numbers": [4],
+    "expected_answer": "FLAN-T5"
+  },
+  {
+    "id": "q013",
+    "category": "B_exact_value",
+    "question": "What is the embedding vector dimension size of all-MiniLM-L6-v2?",
+    "document_name": "eval_capstone.pdf",
+    "relevant_page_numbers": [4],
+    "expected_answer": "384"
+  },
+  {
+    "id": "q014",
+    "category": "B_exact_value",
+    "question": "What is the RRF rank fusion constant k value?",
+    "document_name": "eval_capstone.pdf",
+    "relevant_page_numbers": [4],
+    "expected_answer": "60"
+  },
+  {
+    "id": "q015",
+    "category": "C_semantic",
+    "question": "How does the system transcribe spoken audio into written text?",
+    "document_name": "eval_capstone.pdf",
+    "relevant_page_numbers": [4],
+    "expected_answer": "Spoken audio input is transcribed into text using OpenAI Whisper."
+  },
+  {
+    "id": "q016",
+    "category": "C_semantic",
+    "question": "How are customer complaints categorized for polarity and sentiment?",
+    "document_name": "eval_capstone.pdf",
+    "relevant_page_numbers": [4],
+    "expected_answer": "Complaint text is classified for sentiment using DistilBERT."
+  },
+  {
+    "id": "q017",
+    "category": "C_semantic",
+    "question": "How does DocuMind merge keyword search scores with dense vector similarities?",
+    "document_name": "eval_capstone.pdf",
+    "relevant_page_numbers": [4],
+    "expected_answer": "Combines dense FAISS vectors and sparse BM25 ranks using Reciprocal Rank Fusion."
+  },
+  {
+    "id": "q018",
+    "category": "C_semantic",
+    "question": "What mechanism evaluates joint query-chunk attention to re-order top context items?",
+    "document_name": "eval_capstone.pdf",
+    "relevant_page_numbers": [4],
+    "expected_answer": "Cross-Encoder re-ranking using ms-marco-MiniLM-L-6-v2."
+  },
+  {
+    "id": "q019",
+    "category": "C_semantic",
+    "question": "How are PDF documents parsed into text stream boundaries?",
+    "document_name": "eval_capstone.pdf",
+    "relevant_page_numbers": [4],
+    "expected_answer": "PDF pages are parsed page-by-page using PyMuPDF fitz."
+  },
+  {
+    "id": "q020",
+    "category": "C_semantic",
+    "question": "What similarity measure is computed over normalized chunk embeddings?",
+    "document_name": "eval_capstone.pdf",
+    "relevant_page_numbers": [4],
+    "expected_answer": "Inner Product cosine similarity via FAISS IndexFlatIP."
+  },
+  {
+    "id": "q021",
+    "category": "D_keyword_heavy",
+    "question": "What role does PyMuPDF play in text extraction?",
+    "document_name": "eval_capstone.pdf",
+    "relevant_page_numbers": [4],
+    "expected_answer": "PyMuPDF extracts page text and metadata from PDF files."
+  },
+  {
+    "id": "q022",
+    "category": "D_keyword_heavy",
+    "question": "How is FAISS IndexFlatIP utilized in the vector store?",
+    "document_name": "eval_capstone.pdf",
+    "relevant_page_numbers": [4],
+    "expected_answer": "FAISS IndexFlatIP stores 384-dimensional embeddings for nearest neighbor search."
+  },
+  {
+    "id": "q023",
+    "category": "D_keyword_heavy",
+    "question": "What algorithm performs BM25Okapi sparse lexical retrieval?",
+    "document_name": "eval_capstone.pdf",
+    "relevant_page_numbers": [4],
+    "expected_answer": "BM25Retriever using rank_bm25 BM25Okapi."
+  },
+  {
+    "id": "q024",
+    "category": "D_keyword_heavy",
+    "question": "Which cross-encoder model is used for reranking candidate pools?",
+    "document_name": "eval_capstone.pdf",
+    "relevant_page_numbers": [4],
+    "expected_answer": "cross-encoder/ms-marco-MiniLM-L-6-v2"
+  },
+  {
+    "id": "q025",
+    "category": "D_keyword_heavy",
+    "question": "What are the REST API endpoints provided by FastAPI?",
+    "document_name": "eval_capstone.pdf",
+    "relevant_page_numbers": [5],
+    "expected_answer": "POST /api/documents/upload, POST /api/search, POST /api/query"
+  },
+  {
+    "id": "q026",
+    "category": "E_multi_chunk",
+    "question": "Describe the complete document processing flow from PDF upload to vector indexing.",
+    "document_name": "eval_capstone.pdf",
+    "relevant_page_numbers": [4, 5],
+    "expected_answer": "Upload PDF, extract text with PyMuPDF, split into 500-char chunks, embed with all-MiniLM-L6-v2, index in FAISS and BM25."
+  },
+  {
+    "id": "q027",
+    "category": "E_multi_chunk",
+    "question": "List all specialized machine learning models mentioned across speech, text classification, and generation.",
+    "document_name": "eval_capstone.pdf",
+    "relevant_page_numbers": [4],
+    "expected_answer": "OpenAI Whisper, DistilBERT, DistilRoBERTa, FLAN-T5, all-MiniLM-L6-v2, ms-marco-MiniLM-L-6-v2"
+  },
+  {
+    "id": "q028",
+    "category": "E_multi_chunk",
+    "question": "Explain how hybrid retrieval and cross-encoder reranking combine to produce top-K context chunks.",
+    "document_name": "eval_capstone.pdf",
+    "relevant_page_numbers": [4],
+    "expected_answer": "FAISS vector search and BM25 search retrieve top candidates, fused by RRF, then reranked by Cross-Encoder."
+  },
+  {
+    "id": "q029",
+    "category": "E_multi_chunk",
+    "question": "What key architectural layers comprise the DocuMind system?",
+    "document_name": "eval_capstone.pdf",
+    "relevant_page_numbers": [4, 5],
+    "expected_answer": "React Vite frontend, FastAPI backend, PyMuPDF extractor, FAISS vector store, BM25 retriever, Cross-Encoder reranker, LLM generator."
+  },
+  {
+    "id": "q030",
+    "category": "E_multi_chunk",
+    "question": "Summarize the project declaration and financial tuition details.",
+    "document_name": "eval_capstone.pdf",
+    "relevant_page_numbers": [3, 5],
+    "expected_answer": "Declaration confirms SentriMail is original work by Yash Kumar and team; annual fee is ₹25,000."
+  },
+  {
+    "id": "q031",
+    "category": "F_unanswerable",
+    "question": "What is the CEO's phone number?",
+    "document_name": "eval_capstone.pdf",
+    "relevant_page_numbers": [],
+    "expected_answer": "I couldn't find the answer in the provided documents."
+  },
+  {
+    "id": "q032",
+    "category": "F_unanswerable",
+    "question": "What is the secret recipe for chocolate cake?",
+    "document_name": "eval_capstone.pdf",
+    "relevant_page_numbers": [],
+    "expected_answer": "I couldn't find the answer in the provided documents."
+  },
+  {
+    "id": "q033",
+    "category": "F_unanswerable",
+    "question": "What is the bitcoin wallet private key?",
+    "document_name": "eval_capstone.pdf",
+    "relevant_page_numbers": [],
+    "expected_answer": "I couldn't find the answer in the provided documents."
+  },
+  {
+    "id": "q034",
+    "category": "F_unanswerable",
+    "question": "What stock market prediction is given for next year?",
+    "document_name": "eval_capstone.pdf",
+    "relevant_page_numbers": [],
+    "expected_answer": "I couldn't find the answer in the provided documents."
+  },
+  {
+    "id": "q035",
+    "category": "F_unanswerable",
+    "question": "What is the weather forecast for tomorrow?",
+    "document_name": "eval_capstone.pdf",
+    "relevant_page_numbers": [],
+    "expected_answer": "I couldn't find the answer in the provided documents."
+  }
+]

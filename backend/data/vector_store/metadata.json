@@ -1,6 +1,6 @@
 {
   "dimension": 384,
-  "total_chunks": 7,
+  "total_chunks": 175,
   "id_to_metadata": {
     "0": {
       "chunk_id": "72ff858b-71bd-40c4-86b8-ba53f0d311d7_chunk_0001",
@@ -85,6 +85,2069 @@
       "text": "nducted by KEA (Karnataka\nExaminations Authority)\nCollege Topper: Diploma college topper with 9.5 CGPA in Computer Science & Engineering\nCodeChef Rating: Achieved 500+ difficulty rating demonstrating competitive programming proficiency\nHackathon Leadership: Led teams in multiple hackathon events, coordinating technical strategy and project\ndelivery\nProblem Solving: Strong foundation in Data Structures & Algorithms with focus on optimization and scalability",
       "start_char": 2484,
       "end_char": 2944
+    },
+    "7": {
+      "chunk_id": "ca9b2d86-bbd6-403b-af4c-8fdf402874d2_chunk_0001",
+      "document_id": "ca9b2d86-bbd6-403b-af4c-8fdf402874d2",
+      "document_name": "Duplicate_Receipt.pdf",
+      "page_numbers": [
+        1
+      ],
+      "chunk_index": 1,
+      "text": "P A I D\nB.M.S. College of Engineering\nBull Temple Rd, Basavanagudi, Bengaluru, Karnataka 560019\nhttps://bmsce.ac.in\nReceipt\nStudent Copy\nReceipt No\n: 26-27/9055\nReceipt Date : 10-08-2026\nReceipt for Remittance to BMSCE, Bangalore\nName\n: LOHITH M\nContact No.\n: 9741890336\nBranch & Year\n: Machine Learning / 4\nAcademic Year\n: 2026-2027\nAdmission Quota : DCET-UNAIDED\nUSN\n: 1BM24AI410\nPay Mode\n: Online\nTransaction No\n: 11000377624322\nRemark:\n: Online Payment\nParticulars Of Remittance\nParticular",
+      "start_char": 0,
+      "end_char": 494
+    },
+    "8": {
+      "chunk_id": "ca9b2d86-bbd6-403b-af4c-8fdf402874d2_chunk_0002",
+      "document_id": "ca9b2d86-bbd6-403b-af4c-8fdf402874d2",
+      "document_name": "Duplicate_Receipt.pdf",
+      "page_numbers": [
+        1
+      ],
+      "chunk_index": 2,
+      "text": "line Payment\nParticulars Of Remittance\nParticular\nAmount(Rs)    \nMiscellaneous Fees\n20000.00\nAUTONOMOUS EXAM FEE\n3360.00\nTuition Fees\n69214.00\nVTU Fees\n3510.00\nTotal              Rs. 96084.00\n(Rupee: ninty six thousand eighty four only)\nBalance Details as on:10-08-2026 11:25:25 AM\nDemand: 96084.00 Paid: 96084.00 Balance: 0\nThis is a system generated receipt.",
+      "start_char": 444,
+      "end_char": 804
+    },
+    "9": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0001",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        1
+      ],
+      "chunk_index": 1,
+      "text": "SentriMail : Intelligent Complaint Management System  \n \nDepartment of Machine Learning  \n \n \n \n \n1 \n \nVISVESVARAYA TECHNOLOGICAL UNIVERSITY \n      Jnana Sangama, Belagavi - 590 018, Karnataka \n \nCapstone Project \n(Course code: 24AM6PWPW1) \n   PROJECT WORK REPORT \n\u201cSentriMail: Intelligent Complaint Management System Using \nAI and Predictive Analytics\u201d \n           In the Department of \n      Machine Learning \n            (UG Program: B.E. in Artificial Intelligence and Machine Learning)",
+      "start_char": 0,
+      "end_char": 492
+    },
+    "10": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0002",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        1
+      ],
+      "chunk_index": 2,
+      "text": "in Artificial Intelligence and Machine Learning) \n      Submitted by \n \nLOHITH M \n          1BM24AI410 \nVANSH PARYANI   1BM23AI241  \nNAVEEN KUMAR N 1BM24AI411  \nYASH KUMAR \n1BM23AI219  \n                Semester 6th D \n         Under the Guidance of \n    Syeeda Mujeebunnisa \n              Assistant Professor \nDept. of MEL, BMSCE, Bengaluru \u2013 19 \n \n \nDEPARTMENT OF MACHINE LEARNING \nB.M.S. COLLEGE OF ENGINEERING \n(An Autonomous Institute, Affiliated to VTU)",
+      "start_char": 442,
+      "end_char": 902
+    },
+    "11": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0003",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        1,
+        2
+      ],
+      "chunk_index": 3,
+      "text": "NG \n(An Autonomous Institute, Affiliated to VTU) \nP.O. Box No. 1908, Bull Temple Road, Bengaluru - 560 019 SentriMail : Intelligent Complaint Management System  \n \nDepartment of Machine Learning  \n \n \n \n \n2 \n \nB.M.S COLLEGE OF ENGINEERING \n(An Autonomous Institute, Affiliated to VTU) \n  P.O. Box No. 1908, Bull Temple Road, Bengaluru - 560 019 \nDEPARTMENT OF MACHINE LEARNING \n \n \n   CERTIFICATE \n \nThis is to certify that Mr. Lohith M  bearing USN: 1BM24AI410, Mr. Vansh Paryani  bearing",
+      "start_char": 852,
+      "end_char": 1343
+    },
+    "12": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0004",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        2
+      ],
+      "chunk_index": 4,
+      "text": "ring USN: 1BM24AI410, Mr. Vansh Paryani  bearing \nUSN: 1BM23AI241, Mr. Naveen Kumar N bearing USN: 1BM24AI411, Mr. Yash Kumar \nbearing USN : 1BM23AI219 has satisfactorily completed the Course - Capstone Project Work \n(Course code: 24AM6PWPW1) with the title \u201cSentriMail: Intelligent Complaint Management \nSystem Using AI and Predictive Analytics\u201d in partial fulfillment of academic curriculum \nrequirements of the 6th semester UG Program \u2013 B.E. in Artificial Intelligence and Machine",
+      "start_char": 1293,
+      "end_char": 1778
+    },
+    "13": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0005",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        2
+      ],
+      "chunk_index": 5,
+      "text": "am \u2013 B.E. in Artificial Intelligence and Machine \nLearning in the Department of Machine Learning, BMSCE, an Autonomous Institute, affiliated \nto Visvesvaraya Technological University, Belagavi during May 2026. It is also stated that the \nbase work considered for the presentation is used only for academic purpose and not used in its \noriginal form anywhere for award of any degree. \n \nStudent Signature \n \n \n \nSignature of the Supervisor \nSignature of the Head \n \nSyeeda Mujeebunnisa",
+      "start_char": 1728,
+      "end_char": 2214
+    },
+    "14": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0006",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        2,
+        3
+      ],
+      "chunk_index": 6,
+      "text": "or \nSignature of the Head \n \nSyeeda Mujeebunnisa \nDr. M. Dakshayani \nAssistant Professor, Dept. of MEL, BMSCE \nProf. & Head, Dept. of MEL, BMSCE \n \nExternal Examination \nExaminer Name and Signature \n \n1. \n2. SentriMail : Intelligent Complaint Management System  \n \nDepartment of Machine Learning  \n \n \n \n \n3 \n \nDECLARATION \n \n \nWe, Lohith M, Vansh Paryani, Naveen Kumar N, Yash Kumar, hereby declare that the project",
+      "start_char": 2164,
+      "end_char": 2582
+    },
+    "15": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0007",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        3
+      ],
+      "chunk_index": 7,
+      "text": "r N, Yash Kumar, hereby declare that the project \nwork titled \" SentriMail: Intelligent Complaint Management System Using AI and Predictive \nAnalytics \" is an original work carried out by us under the guidance of Amita S, Assistant \nProfessor, at Dept. of MEL, BMSCE. The work presented in this report has not been submitted \nelsewhere for any other degree, diploma, or certification. \nWe declare that all the references and sources used in the report have been properly",
+      "start_char": 2532,
+      "end_char": 3004
+    },
+    "16": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0008",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        3,
+        4
+      ],
+      "chunk_index": 8,
+      "text": "nd sources used in the report have been properly \nacknowledged and cited. No part of this report has been copied, plagiarized, or reproduced \nfrom another work without proper attribution. \n \n \n \n \n \n \n \n- Lohith M (1BM24AI410) \nSignature \n \n- Vansh Paryani (1BM23AI241) \nSignature \n \n- Naveen Kumar N (1BM24AI411) \nSignature \n \n- Yash Kumar (1BM23AI219) \nSignature SentriMail : Intelligent Complaint Management System  \n \nDepartment of Machine Learning  \n \n \n \n \n4 \n \nACKNOWLEDGEMENT",
+      "start_char": 2954,
+      "end_char": 3443
+    },
+    "17": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0009",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        4
+      ],
+      "chunk_index": 9,
+      "text": "hine Learning  \n \n \n \n \n4 \n \nACKNOWLEDGEMENT \n \n \nWe would like to express our deepest gratitude and sincere thanks to our guide Prof. Syeeda \nMujeebunnisa S, Associate/Assistant Professor, Department of Machine Learning, Bengaluru, \nfor her/his keen interest and encouragement in guiding us and bringing the work to reality. \n \nWe are grateful to Dr. M. Dakshayani, Professor and Head, Department of Machine Learning, \nBengaluru, for her valuable suggestions and advice throughout our work period.",
+      "start_char": 3393,
+      "end_char": 3893
+    },
+    "18": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0010",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        4
+      ],
+      "chunk_index": 10,
+      "text": "ggestions and advice throughout our work period. \n \nWe express our profound gratitude to Hon\u2019ble Management and Dr. Bheeshma Arya, \nPrincipal, BMSCE, Bengaluru for providing the necessary facilities and an ambient \nenvironment to work. \n \nWe would like to thank all the Staff, Department of Machine Learning for their support and \nencouragement during the course of this project. \n \nLast but not the least, we would like to thank our parents, family and friends, without whose",
+      "start_char": 3843,
+      "end_char": 4321
+    },
+    "19": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0011",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        4,
+        5
+      ],
+      "chunk_index": 11,
+      "text": "k our parents, family and friends, without whose \nhelp and encouragement this work would have been impossible. \n \n \n \n \n \n- Lohith M (1BM24AI410) \nSignature \n \n- Vansh Paryani (1BM23AI241) \nSignature \n \n- Naveen Kumar N (1BM24AI411) \nSignature \n \n- Yash Kumar  (1BM23AI219) \nSignature SentriMail : Intelligent Complaint Management System  \n \nDepartment of Machine Learning  \n \n \n \n \n5 \n \nTABLE OF CONTENTS \n \nDeclaration \nAcknowledgement \nAbstract \ni \nii \niii \nTable of Contents \niv \n1",
+      "start_char": 4271,
+      "end_char": 4758
+    },
+    "20": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0012",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        5
+      ],
+      "chunk_index": 12,
+      "text": "Abstract \ni \nii \niii \nTable of Contents \niv \n1 \nINTRODUCTION \n1.1 \nOverview \n10 \n1.2 \nOrganization of the Report \n13 \n2 \nPROBLEM STATEMENT \n2.1 \nProblem Statement \n15 \n2.2 \nMotivation \n16 \n2.3 \nObjectives and Scope \n17 \n3 \nLITERATURE SURVEY \n3.1 \nExisting System \n20 \n3.2 \nResearch Gap \n21 \n4 \nSYSTEM REQUIREMENT SPECIFICATION \n4.1 \nFunctional Requirements \n21 \n4.2 \nNon-functional Requirements \n21 \n4.3 \nHardware Requirements \n22 \n4.4 \nSoftware Requirements \n22 \n5 \nSYSTEM DESIGN \n5.1",
+      "start_char": 4708,
+      "end_char": 5197
+    },
+    "21": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0013",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        5,
+        6
+      ],
+      "chunk_index": 13,
+      "text": "Software Requirements \n22 \n5 \nSYSTEM DESIGN \n5.1 \nSystem Architecture \n28 \n5.2 \nProposed Methodology \n29 \n5.3 \nDetailed Design \n30 \n5.3.1 Use Case Diagram \n5.3.2 Activity Diagram \n5.3.3 Class Diagram \n31-\n35 \n6 \nExpected Outcome and Future Work \n6.1 \nExpected Outcome \n37 \n6.2 \nFuture Work \n38 \n7 \nConclusion \n39 \n8 \nReferences \n40 SentriMail : Intelligent Complaint Management System  \n \nDepartment of Machine Learning  \n \n \n \n \n6 \n \n \nLIST OF FIGURES \n \nFigure \nNo. \nDescription \nPage \nNo. \n5.1",
+      "start_char": 5147,
+      "end_char": 5645
+    },
+    "22": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0014",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        6,
+        7
+      ],
+      "chunk_index": 14,
+      "text": "URES \n \nFigure \nNo. \nDescription \nPage \nNo. \n5.1 \nSystem Architecture Diagram \n28 \n5.2 \nProposed Methodology \n30 \n5.3.1 \nUse Case Diagram \n31 \n5.3.2 \nActivity Diagram \n33 \n5.3.3 \nClass Diagram \n36 \n \n \n \n \n \n \n \n \n \n \nLIST OF TABLES \n \nTable No. \nDescription \nPage \nNo. \n4.1 \nFunctional Requirements \n20 \n4.2 \nNon-Functional Requirements \n20 \n4.3 \nHardware Requirements \n21 \n4.4 \nSoftware Requirements \n21 SentriMail : Intelligent Complaint Management System  \n \nDepartment of Machine Learning",
+      "start_char": 5595,
+      "end_char": 6095
+    },
+    "23": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0015",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        7
+      ],
+      "chunk_index": 15,
+      "text": "t System  \n \nDepartment of Machine Learning  \n \n \n \n \n7 \n \nABSTRACT \n \nIn today's digital world, organizations across various sectors such as banking, healthcare, e-\ncommerce, telecommunications, education, and public services receive a large number of \ncustomer complaints every day. These complaints are submitted through multiple channels \nincluding websites, emails, support portals, mobile applications, and customer service",
+      "start_char": 6045,
+      "end_char": 6476
+    },
+    "24": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0016",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        7
+      ],
+      "chunk_index": 16,
+      "text": "rtals, mobile applications, and customer service \nplatforms. Managing such a large volume of complaints manually is a time-consuming and \nresource-intensive process. Traditional complaint management systems primarily focus on \nstoring and tracking complaints but often lack intelligent mechanisms for prioritization, \nanalysis, and automated resolution support. As a result, organizations face delayed response",
+      "start_char": 6426,
+      "end_char": 6838
+    },
+    "25": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0017",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        7
+      ],
+      "chunk_index": 17,
+      "text": "As a result, organizations face delayed response \ntimes, inefficient resource allocation, inconsistent decision-making, and reduced customer \nsatisfaction. \nRecent advancements in Artificial Intelligence (AI), Machine Learning (ML), and Natural \nLanguage Processing (NLP) have created opportunities to transform conventional complaint \nmanagement systems into intelligent decision-support platforms. Modern transformer-based",
+      "start_char": 6788,
+      "end_char": 7214
+    },
+    "26": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0018",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        7
+      ],
+      "chunk_index": 18,
+      "text": "sion-support platforms. Modern transformer-based \nlanguage models are capable of understanding textual context, identifying emotions, detecting \nsentiment, and generating human-like responses. These capabilities can be leveraged to \nautomate various stages of the complaint handling process and improve operational efficiency. \nHowever, many existing complaint management solutions still rely heavily on manual \nintervention and lack advanced features such as multilingual processing, emotion-aware",
+      "start_char": 7164,
+      "end_char": 7664
+    },
+    "27": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0019",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        7
+      ],
+      "chunk_index": 19,
+      "text": "s such as multilingual processing, emotion-aware \nprioritization, automated escalation, and AI-assisted response generation. \nSentriMail is proposed as an AI-powered Intelligent Complaint Management System designed \nto automate and enhance the complete complaint lifecycle. The system integrates advanced \nNatural Language Processing techniques, machine learning models, and predictive analytics \nto analyze complaints, determine their urgency, and assist administrators in resolving issues",
+      "start_char": 7614,
+      "end_char": 8106
+    },
+    "28": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0020",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        7
+      ],
+      "chunk_index": 20,
+      "text": "y, and assist administrators in resolving issues \neffectively. The primary objective of the system is to reduce manual effort while improving \nthe accuracy, speed, and transparency of complaint management processes. \nThe architecture of SentriMail consists of four major components: the user interface layer, \napplication processing layer, artificial intelligence layer, and database layer. Users can submit \ncomplaints in both text and audio formats through a web-based platform. Audio complaints",
+      "start_char": 8056,
+      "end_char": 8555
+    },
+    "29": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0021",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        7,
+        8
+      ],
+      "chunk_index": 21,
+      "text": "s through a web-based platform. Audio complaints \nare automatically converted into text using OpenAI Whisper speech recognition technology. \nThe system then performs automatic language detection and supports multilingual complaint SentriMail : Intelligent Complaint Management System  \n \nDepartment of Machine Learning  \n \n \n \n \n8 \n \nprocessing through translation services. This ensures that users can interact with the platform \nregardless of their preferred language.",
+      "start_char": 8505,
+      "end_char": 8977
+    },
+    "30": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0022",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        8
+      ],
+      "chunk_index": 22,
+      "text": "latform \nregardless of their preferred language. \nThe AI engine forms the core of the proposed system. DistilBERT is utilized for sentiment \nanalysis to determine whether a complaint expresses positive or negative sentiment. \nDistilRoBERTa is employed for emotion detection, enabling the system to identify emotional \nstates such as anger, sadness, fear, surprise, disgust, and joy. These emotional indicators \nprovide additional context regarding the severity and urgency of complaints. A weighted",
+      "start_char": 8927,
+      "end_char": 9427
+    },
+    "31": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0023",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        8
+      ],
+      "chunk_index": 23,
+      "text": "e severity and urgency of complaints. A weighted \npriority prediction mechanism combines sentiment scores, emotional intensity, and predefined \nurgency indicators to classify complaints into different priority levels such as Low, Medium, \nHigh, and Critical. \nIn addition to complaint analysis, SentriMail incorporates an AI-based response generation \nmodule using the FLAN-T5 transformer model. This module generates context-aware and",
+      "start_char": 9377,
+      "end_char": 9814
+    },
+    "32": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0024",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        8
+      ],
+      "chunk_index": 24,
+      "text": "r model. This module generates context-aware and \nempathetic response suggestions that assist administrators in drafting appropriate resolutions. \nThe generated responses help maintain consistency in communication while reducing the \nworkload on support personnel. To further improve service quality, the system implements an \nautomated escalation mechanism using APScheduler. Complaints that remain unresolved",
+      "start_char": 9764,
+      "end_char": 10176
+    },
+    "33": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0025",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        8
+      ],
+      "chunk_index": 25,
+      "text": "g APScheduler. Complaints that remain unresolved \nbeyond predefined time limits are automatically escalated to higher priority levels, ensuring \ntimely attention and preventing Service Level Agreement (SLA) violations. \nThe system is developed using FastAPI as the backend framework due to its high performance \nand asynchronous processing capabilities. MongoDB serves as the primary database for storing \ncomplaint records, user information, administrative actions, and system logs. To improve",
+      "start_char": 10126,
+      "end_char": 10622
+    },
+    "34": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0026",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        8
+      ],
+      "chunk_index": 26,
+      "text": "inistrative actions, and system logs. To improve \nreliability and fault tolerance, a JSON-based fallback storage mechanism is implemented to \nensure uninterrupted operation in the event of database connectivity issues. Role-Based Access \nControl (RBAC) is incorporated to provide secure access to users and administrators while \nmaintaining data confidentiality and integrity. \nThe expected outcomes of SentriMail include faster complaint resolution, improved",
+      "start_char": 10572,
+      "end_char": 11033
+    },
+    "35": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0027",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        8
+      ],
+      "chunk_index": 27,
+      "text": "il include faster complaint resolution, improved \nprioritization accuracy, enhanced customer satisfaction, reduced operational costs, and better \nresource utilization. By integrating AI-driven analytics, multilingual support, automated \nescalation, and intelligent response generation into a single platform, SentriMail offers a \ncomprehensive solution for modern complaint management challenges. The proposed system",
+      "start_char": 10983,
+      "end_char": 11401
+    },
+    "36": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0028",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        8,
+        9
+      ],
+      "chunk_index": 28,
+      "text": "laint management challenges. The proposed system \ndemonstrates the practical application of Artificial Intelligence and Machine Learning in \ncustomer service automation and provides a scalable framework that can be adopted across \nmultiple industries. SentriMail : Intelligent Complaint Management System  \n \nDepartment of Machine Learning  \n \n \n \n \n9 \n \n1. INTRODUCTION \n1.1 Overview \n The rapid growth of digital technologies has fundamentally transformed the way organizations",
+      "start_char": 11351,
+      "end_char": 11832
+    },
+    "37": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0029",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        9
+      ],
+      "chunk_index": 29,
+      "text": "fundamentally transformed the way organizations \ninteract with their customers. Businesses, government agencies, healthcare institutions, \neducational organizations, and service providers increasingly rely on online platforms to receive \ncustomer feedback, service requests, and complaints. As the number of users accessing digital \nservices continues to grow, organizations are required to manage a significantly larger volume",
+      "start_char": 11782,
+      "end_char": 12212
+    },
+    "38": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0030",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        9
+      ],
+      "chunk_index": 30,
+      "text": "required to manage a significantly larger volume \nof complaints and grievances than ever before. Effective complaint management has therefore \nbecome a critical component of customer relationship management and service quality assurance. \n \n Traditional complaint management systems primarily function as storage and tracking platforms. \nThese systems allow users to submit complaints and enable administrators to monitor complaint",
+      "start_char": 12162,
+      "end_char": 12595
+    },
+    "39": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0031",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        9
+      ],
+      "chunk_index": 31,
+      "text": "s and enable administrators to monitor complaint \nstatus. However, most existing solutions depend heavily on manual intervention for complaint \nanalysis, prioritization, categorization, and resolution. Human operators are often required to read \neach complaint individually, assess its urgency, determine the appropriate department for \nhandling the issue, and prepare suitable responses. Such manual processes are time-consuming,",
+      "start_char": 12545,
+      "end_char": 12977
+    },
+    "40": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0032",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        9
+      ],
+      "chunk_index": 32,
+      "text": "onses. Such manual processes are time-consuming, \nexpensive, and prone to inconsistencies. As complaint volumes increase, organizations \nfrequently experience delayed response times, inefficient resource utilization, and reduced \ncustomer satisfaction. \n \n Another major challenge associated with conventional complaint handling systems is the inability \nto understand the context and emotional intensity of customer concerns. Two complaints may",
+      "start_char": 12927,
+      "end_char": 13374
+    },
+    "41": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0033",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        9
+      ],
+      "chunk_index": 33,
+      "text": "tensity of customer concerns. Two complaints may \nappear similar in structure while representing significantly different levels of urgency. For \nexample, a customer expressing extreme frustration regarding a critical service outage should \nreceive higher priority than a routine inquiry. Traditional systems generally lack the capability \nto automatically identify emotional indicators, making prioritization dependent on human",
+      "start_char": 13324,
+      "end_char": 13753
+    },
+    "42": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0034",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        9,
+        10
+      ],
+      "chunk_index": 34,
+      "text": "cators, making prioritization dependent on human \njudgment. This often results in critical complaints being overlooked or delayed. \n \n The emergence of Artificial Intelligence (AI), Machine Learning (ML), and Natural Language \nProcessing (NLP) has created new opportunities for automating and improving complaint \nmanagement processes. Recent advances in transformer-based language models have SentriMail : Intelligent Complaint Management System  \n \nDepartment of Machine Learning  \n \n \n \n \n10",
+      "start_char": 13703,
+      "end_char": 14201
+    },
+    "43": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0035",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        10
+      ],
+      "chunk_index": 35,
+      "text": "Department of Machine Learning  \n \n \n \n \n10 \n \ndemonstrated remarkable capabilities in understanding human language, identifying sentiment, \ndetecting emotions, summarizing information, and generating meaningful responses. Models \nsuch as BERT, RoBERTa, T5, and their lightweight variants have achieved state-of-the-art \nperformance across a wide range of language processing tasks. These developments have",
+      "start_char": 14151,
+      "end_char": 14562
+    },
+    "44": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0036",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        10
+      ],
+      "chunk_index": 36,
+      "text": "nguage processing tasks. These developments have \nenabled organizations to incorporate intelligent automation into customer support and service \nmanagement systems. \n \n Natural Language Processing plays a particularly important role in understanding customer \ncomplaints. NLP techniques allow computers to process unstructured textual information and \nextract meaningful insights from user-generated content. Sentiment analysis enables the",
+      "start_char": 14512,
+      "end_char": 14953
+    },
+    "45": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0037",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        10
+      ],
+      "chunk_index": 37,
+      "text": "enerated content. Sentiment analysis enables the \nidentification of positive, negative, or neutral opinions expressed within a complaint. Emotion \ndetection provides a deeper understanding of the psychological state of customers by \nidentifying emotions such as anger, sadness, fear, joy, surprise, and disgust. These insights can \nsignificantly improve the prioritization and handling of complaints.",
+      "start_char": 14903,
+      "end_char": 15307
+    },
+    "46": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0038",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        10
+      ],
+      "chunk_index": 38,
+      "text": "the prioritization and handling of complaints. \n \n In addition to textual analysis, modern customer service systems increasingly require support for \nmultilingual communication. Organizations operating in diverse geographical regions often \nreceive complaints in multiple languages. Manual translation introduces additional delays and \noperational costs. AI-powered language detection and translation technologies provide an",
+      "start_char": 15257,
+      "end_char": 15683
+    },
+    "47": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0039",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        10
+      ],
+      "chunk_index": 39,
+      "text": "etection and translation technologies provide an \neffective solution by automatically identifying the language of submitted complaints and \nconverting them into a common processing language. This capability enables organizations to \nserve a broader customer base while maintaining consistency in complaint analysis. \n \n \n Another emerging trend in customer support automation is the use of Artificial Intelligence for",
+      "start_char": 15633,
+      "end_char": 16052
+    },
+    "48": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0040",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        10
+      ],
+      "chunk_index": 40,
+      "text": "mation is the use of Artificial Intelligence for \nresponse generation. Large language models are capable of generating contextually relevant \nand human-like responses based on complaint content. These AI-generated suggestions assist \nsupport personnel in preparing professional and empathetic responses, thereby reducing \nworkload and improving communication quality. Automated response generation not only",
+      "start_char": 16002,
+      "end_char": 16410
+    },
+    "49": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0041",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        10,
+        11
+      ],
+      "chunk_index": 41,
+      "text": "quality. Automated response generation not only \nenhances efficiency but also promotes consistency in customer interactions. SentriMail : Intelligent Complaint Management System  \n \nDepartment of Machine Learning  \n \n \n \n \n11 \n \n  To address the limitations of traditional complaint management approaches, this project proposes \nSentriMail, an Intelligent Complaint Management System that leverages Artificial Intelligence",
+      "start_char": 16360,
+      "end_char": 16785
+    },
+    "50": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0042",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        11
+      ],
+      "chunk_index": 42,
+      "text": "nt System that leverages Artificial Intelligence \nand Predictive Analytics to automate the complaint lifecycle. The system is designed to analyze \ncomplaints submitted through text or audio formats, identify sentiment and emotional \nindicators, determine complaint priority, generate response recommendations, and facilitate \nefficient complaint resolution. The objective is to create a comprehensive platform that supports \nboth users and administrators while minimizing manual effort.",
+      "start_char": 16735,
+      "end_char": 17225
+    },
+    "51": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0043",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        11
+      ],
+      "chunk_index": 43,
+      "text": "administrators while minimizing manual effort. \n \n   SentriMail incorporates several advanced technologies to achieve these objectives. OpenAI \nWhisper is used for converting audio complaints into textual format. Language detection and \ntranslation modules enable multilingual complaint processing. DistilBERT is utilized for \nsentiment analysis, while DistilRoBERTa performs emotion detection. The FLAN-T5 \ntransformer model generates intelligent response suggestions. FastAPI provides a high-",
+      "start_char": 17175,
+      "end_char": 17670
+    },
+    "52": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0044",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        11
+      ],
+      "chunk_index": 44,
+      "text": "nt response suggestions. FastAPI provides a high-\nperformance backend framework, and MongoDB serves as the primary data storage solution. \nAutomated complaint escalation is implemented using APScheduler to ensure timely handling \nof unresolved complaints. \n \n  The system architecture follows a modular design approach consisting of multiple interconnected \ncomponents. Users interact with the system through a web-based interface where complaints",
+      "start_char": 17620,
+      "end_char": 18069
+    },
+    "53": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0045",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        11
+      ],
+      "chunk_index": 45,
+      "text": "m through a web-based interface where complaints \ncan be submitted and tracked. The backend processing layer manages authentication, complaint \nhandling, and communication between different modules. The AI processing layer performs \nlinguistic analysis and priority prediction. The database layer stores complaint records, user \ninformation, logs, and administrative actions. Together, these components create a scalable and \nreliable complaint management ecosystem.",
+      "start_char": 18019,
+      "end_char": 18489
+    },
+    "54": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0046",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        11
+      ],
+      "chunk_index": 46,
+      "text": "and \nreliable complaint management ecosystem. \n \n   The significance of SentriMail extends beyond simple complaint tracking. By integrating \nArtificial Intelligence into complaint management workflows, the system improves decision-\nmaking, enhances transparency, reduces operational overhead, and enables organizations to \nprovide better customer experiences. The ability to automatically identify urgent complaints,",
+      "start_char": 18439,
+      "end_char": 18858
+    },
+    "55": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0047",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        11,
+        12
+      ],
+      "chunk_index": 47,
+      "text": "ity to automatically identify urgent complaints, \ngenerate response recommendations, and support multilingual communication makes the \nsystem applicable across multiple domains including healthcare, banking, education, \ntelecommunications, government services, and e-commerce platforms. SentriMail : Intelligent Complaint Management System  \n \nDepartment of Machine Learning  \n \n \n \n \n12 \n \n \n \n  In conclusion, SentriMail represents a modern approach to complaint management that combines",
+      "start_char": 18808,
+      "end_char": 19299
+    },
+    "56": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0048",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        12
+      ],
+      "chunk_index": 48,
+      "text": "n approach to complaint management that combines \nArtificial Intelligence, Machine Learning, Natural Language Processing, and predictive \nanalytics to overcome the limitations of traditional systems. By automating key complaint \nhandling activities and providing intelligent decision support, the system contributes toward \nmore efficient, responsive, and customer-centric service delivery. \n \n1.2 \nOrganization of the Report",
+      "start_char": 19249,
+      "end_char": 19678
+    },
+    "57": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0049",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        12
+      ],
+      "chunk_index": 49,
+      "text": "e delivery. \n \n1.2 \nOrganization of the Report \n \nThis report is divided into seven chapters. Chapter 1 provides an introduction to the SentriMail \nproject and its objectives. Chapter 2 discusses the problem statement, motivation, objectives, \nand scope of the project. Chapter 3 presents the literature survey and identifies research gaps in \nexisting systems. Chapter 4 describes the functional and non-functional requirements along",
+      "start_char": 19628,
+      "end_char": 20064
+    },
+    "58": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0050",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        12,
+        13
+      ],
+      "chunk_index": 50,
+      "text": "functional and non-functional requirements along \nwith hardware and software requirements. Chapter 5 explains the system architecture, \nmethodology, and UML diagrams. Chapter 6 discusses the expected outcomes and future scope \nof the project. Finally, Chapter 7 concludes the report and summarizes the overall work carried \nout. SentriMail : Intelligent Complaint Management System  \n \nDepartment of Machine Learning  \n \n \n \n \n13 \n \n2. PROBLEM STATEMENT \n2.1 Problem Statement",
+      "start_char": 20014,
+      "end_char": 20492
+    },
+    "59": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0051",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        13
+      ],
+      "chunk_index": 51,
+      "text": "3 \n \n2. PROBLEM STATEMENT \n2.1 Problem Statement \nIn the modern digital era, organizations across various sectors such as banking, healthcare, e-\ncommerce, education, telecommunications, and public services receive a massive number of \ncustomer complaints every day through websites, emails, mobile applications, and support \nportals. Managing these complaints efficiently has become a major challenge for organizations",
+      "start_char": 20442,
+      "end_char": 20863
+    },
+    "60": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0052",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        13
+      ],
+      "chunk_index": 52,
+      "text": "y has become a major challenge for organizations \ndue to the increasing volume of customer interactions and the growing expectation for faster and \nmore accurate responses. Traditional complaint management systems mainly focus on complaint \nstorage and basic ticket tracking, but they lack intelligent mechanisms for understanding, \nprioritizing, and analyzing complaints automatically. \n \nMost existing systems rely heavily on manual intervention where support staff must individually",
+      "start_char": 20813,
+      "end_char": 21300
+    },
+    "61": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0053",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        13
+      ],
+      "chunk_index": 53,
+      "text": "tervention where support staff must individually \nread, categorize, prioritize, and respond to each complaint. This process is time-consuming, \nlabor-intensive, and prone to inconsistencies and human errors. Critical complaints may remain \nunresolved for long periods while less important complaints receive unnecessary attention. Such \ninefficiencies lead to delayed resolutions, reduced customer satisfaction, poor resource \nutilization, and increased operational costs for organizations.",
+      "start_char": 21250,
+      "end_char": 21744
+    },
+    "62": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0054",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        13
+      ],
+      "chunk_index": 54,
+      "text": "increased operational costs for organizations. \n \nAnother major limitation of conventional systems is the inability to understand the emotional state \nand urgency of customer complaints. Existing platforms generally treat all complaints similarly \nwithout considering factors such as anger, frustration, sadness, or urgency expressed by the \ncustomer. Furthermore, many systems lack multilingual support, making it difficult for users to",
+      "start_char": 21694,
+      "end_char": 22133
+    },
+    "63": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0055",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        13
+      ],
+      "chunk_index": 55,
+      "text": "ingual support, making it difficult for users to \nsubmit complaints in their preferred language. Organizations also face challenges in handling \naudio complaints, generating contextual responses, and maintaining consistent communication \nwith customers. \n \nWith the rapid advancement of Artificial Intelligence, Machine Learning, and Natural Language \nProcessing technologies, there is an opportunity to develop intelligent complaint management",
+      "start_char": 22083,
+      "end_char": 22529
+    },
+    "64": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0056",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        13,
+        14
+      ],
+      "chunk_index": 56,
+      "text": "nity to develop intelligent complaint management \nsystems capable of automating complaint analysis and decision-making processes. Therefore, \nthere is a need for a smart and scalable platform that can automatically analyze complaint content, \ndetect sentiment and emotions, determine complaint priority, support multilingual communication, \ngenerate response suggestions, and improve the efficiency of complaint handling processes. SentriMail : Intelligent Complaint Management System",
+      "start_char": 22479,
+      "end_char": 22968
+    },
+    "65": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0057",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        14
+      ],
+      "chunk_index": 57,
+      "text": "ail : Intelligent Complaint Management System  \n \nDepartment of Machine Learning  \n \n \n \n \n14 \n \n \n \n2.2 Motivation \n \n  The motivation behind developing SentriMail arises from the growing need for efficient and \nintelligent complaint management systems in modern organizations. As businesses and institutions \nincreasingly rely on digital platforms to interact with customers, the number of complaints and",
+      "start_char": 22918,
+      "end_char": 23326
+    },
+    "66": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0058",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        14
+      ],
+      "chunk_index": 58,
+      "text": "act with customers, the number of complaints and \nservice requests has increased significantly. Managing these complaints manually is becoming \ndifficult due to the large volume of data, limited human resources, and the need for quick \nresponses. Delays in resolving customer issues can negatively impact customer satisfaction, \norganizational reputation, and overall service quality. \n \n Traditional complaint management systems primarily focus on recording and tracking complaints.",
+      "start_char": 23276,
+      "end_char": 23761
+    },
+    "67": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0059",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        14
+      ],
+      "chunk_index": 59,
+      "text": "rily focus on recording and tracking complaints. \nHowever, they often lack the ability to automatically understand the content of complaints, identify \nurgent issues, and assist administrators in making informed decisions. Human operators must \nmanually review complaints, determine their importance, and prepare responses, which consumes \nvaluable time and increases the possibility of errors and inconsistencies. As complaint volumes",
+      "start_char": 23711,
+      "end_char": 24148
+    },
+    "68": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0060",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        14
+      ],
+      "chunk_index": 60,
+      "text": "errors and inconsistencies. As complaint volumes \ncontinue to grow, organizations require smarter solutions that can automate these repetitive tasks \nwhile maintaining accuracy and reliability. \n \n Recent advancements in Artificial Intelligence, Machine Learning, and Natural Language \nProcessing have demonstrated remarkable capabilities in understanding human language and \nextracting meaningful insights from textual data. Technologies such as sentiment analysis,",
+      "start_char": 24098,
+      "end_char": 24566
+    },
+    "69": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0061",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        14
+      ],
+      "chunk_index": 61,
+      "text": "l data. Technologies such as sentiment analysis, \nemotion detection, speech recognition, and text generation provide an opportunity to transform \ntraditional complaint management into an intelligent and automated process. These technologies \ncan help organizations identify critical complaints, understand customer emotions, prioritize issues \neffectively, and generate appropriate response suggestions. \n Another motivating factor is the increasing diversity of users and communication channels.",
+      "start_char": 24516,
+      "end_char": 25014
+    },
+    "70": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0062",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        14
+      ],
+      "chunk_index": 62,
+      "text": "g diversity of users and communication channels. \nOrganizations often receive complaints in different languages and formats, including text and \nvoice messages. Handling multilingual and audio complaints manually can be challenging and \ntime-consuming. By incorporating language detection, translation, and speech-to-text capabilities, \nthe proposed system can improve accessibility and ensure that all users receive equal service",
+      "start_char": 24964,
+      "end_char": 25396
+    },
+    "71": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0063",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        14,
+        15
+      ],
+      "chunk_index": 63,
+      "text": "and ensure that all users receive equal service \nregardless of their language preferences. SentriMail : Intelligent Complaint Management System  \n \nDepartment of Machine Learning  \n \n \n \n \n15 \n \n2.3 Objectives and Scope \n \n2.3.1 Objectives \nThe primary objectives of the SentriMail project are: \n1. To design and develop an AI-powered complaint management system that automates the \ncomplaint handling process. \n2. To enable users to submit complaints through both text and audio formats.",
+      "start_char": 25346,
+      "end_char": 25837
+    },
+    "72": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0064",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        15
+      ],
+      "chunk_index": 64,
+      "text": "complaints through both text and audio formats. \n3. To perform sentiment analysis and emotion detection using Natural Language Processing \ntechniques for better understanding of customer concerns. \n4. To implement multilingual support through automatic language detection and translation \nmechanisms. \n5. To develop a priority prediction system that classifies complaints into different severity \nlevels based on their content and urgency.",
+      "start_char": 25787,
+      "end_char": 26229
+    },
+    "73": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0065",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        15
+      ],
+      "chunk_index": 65,
+      "text": "rity \nlevels based on their content and urgency. \n6. To generate intelligent response suggestions that assist administrators in resolving \ncomplaints efficiently. \n7. To implement an automated escalation mechanism for unresolved complaints to ensure \ntimely resolution. \n8. To improve customer satisfaction, reduce manual workload, and enhance the overall \nefficiency of complaint management processes. \n2.3.2 Scope",
+      "start_char": 26179,
+      "end_char": 26596
+    },
+    "74": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0066",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        15
+      ],
+      "chunk_index": 66,
+      "text": "of complaint management processes. \n2.3.2 Scope \nThe scope of SentriMail includes the complete lifecycle of complaint management, beginning \nfrom complaint submission and ending with complaint resolution and notification. The system \nsupports complaint registration through text and audio inputs, allowing users to communicate \ntheir concerns conveniently. It incorporates Artificial Intelligence and Natural Language",
+      "start_char": 26546,
+      "end_char": 26966
+    },
+    "75": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0067",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        15
+      ],
+      "chunk_index": 67,
+      "text": "tes Artificial Intelligence and Natural Language \nProcessing techniques to analyze complaint content, detect sentiment and emotions, assign \npriority levels, and generate response suggestions. \nThe proposed system is intended for organizations that receive large volumes of customer \ncomplaints, including businesses, educational institutions, healthcare organizations, \ngovernment departments, banking services, and e-commerce platforms. The system provides",
+      "start_char": 26916,
+      "end_char": 27376
+    },
+    "76": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0068",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        15,
+        16
+      ],
+      "chunk_index": 68,
+      "text": "s, and e-commerce platforms. The system provides \nmultilingual support, automated complaint escalation, complaint tracking, and role-based \naccess for users and administrators.The project focuses on developing a scalable and intelligent \nweb-based solution that improves complaint handling efficiency and decision-making. Future \nenhancements may include integration with customer relationship management (CRM) . SentriMail : Intelligent Complaint Management System",
+      "start_char": 27326,
+      "end_char": 27796
+    },
+    "77": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0069",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        16
+      ],
+      "chunk_index": 69,
+      "text": "ail : Intelligent Complaint Management System  \n \nDepartment of Machine Learning  \n \n \n \n \n16 \n \n3. LITERATURE SURVEY \n3.1 Existing Systems and Related Research \n Transformer Architectures and Natural Language processing  \n \n[1] Devlin, J., Chang, M. W., Lee, K., and Toutanova, K. (2019) introduced BERT \n(Bidirectional Encoder Representations from Transformers) in \"BERT: Pre-training of Deep \nBidirectional Transformers for Language Understanding.\" The model demonstrated the",
+      "start_char": 27746,
+      "end_char": 28226
+    },
+    "78": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0070",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        16
+      ],
+      "chunk_index": 70,
+      "text": "guage Understanding.\" The model demonstrated the \neffectiveness of bidirectional contextual learning and achieved state-of-the-art performance \nacross several NLP benchmarks. BERT forms the foundation of many modern sentiment \nanalysis and text classification systems. \n \n[2] Sanh, V., Debut, L., Chaumond, J., and Wolf, T. (2019) proposed DistilBERT in \n\"DistilBERT, a Distilled Version of BERT.\" The model reduces computational requirements",
+      "start_char": 28176,
+      "end_char": 28620
+    },
+    "79": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0071",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        16
+      ],
+      "chunk_index": 71,
+      "text": "T.\" The model reduces computational requirements \nwhile maintaining most of BERT\u2019s performance. DistilBERT is widely used in resource-\nefficient NLP applications and is employed in this project for sentiment analysis. \n \n[3] Liu, Y., Ott, M., Goyal, N., et al. (2019) introduced RoBERTa in \"RoBERTa: A Robustly \nOptimized BERT Pretraining Approach.\" The work improved BERT's training methodology \nand achieved higher accuracy on several NLP tasks. Variants of RoBERTa are commonly used",
+      "start_char": 28570,
+      "end_char": 29057
+    },
+    "80": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0072",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        16
+      ],
+      "chunk_index": 72,
+      "text": "NLP tasks. Variants of RoBERTa are commonly used \nfor emotion detection and text classification. \n \n[4] Hartmann, J. (2022) developed Emotion English DistilRoBERTa, a transformer-based \nmodel specifically fine-tuned for emotion classification. The model can identify emotions such \nas anger, sadness, fear, joy, surprise, and disgust, making it suitable for customer complaint \nanalysis. \n \n[5] Raffel, C., Shazeer, N., Roberts, A., et al. (2020) introduced T5 (Text-to-Text Transfer",
+      "start_char": 29007,
+      "end_char": 29492
+    },
+    "81": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0073",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        16
+      ],
+      "chunk_index": 73,
+      "text": "al. (2020) introduced T5 (Text-to-Text Transfer \nTransformer) in \"Exploring the Limits of Transfer Learning with a Unified Text-to-Text \nTransformer.\" T5 unified multiple NLP tasks under a text-generation framework and \ndemonstrated excellent performance in text summarization and response generation. \n \n3.1.2 Sentiment Analysis and Emotion Detection \n \n[6] Pang, B., and Lee, L. (2008) presented foundational work in sentiment analysis through",
+      "start_char": 29442,
+      "end_char": 29890
+    },
+    "82": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0074",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        16,
+        17
+      ],
+      "chunk_index": 74,
+      "text": "foundational work in sentiment analysis through \n\"Opinion Mining and Sentiment Analysis.\" Their research established the importance of \nautomatically extracting opinions and emotions from textual data. SentriMail : Intelligent Complaint Management System  \n \nDepartment of Machine Learning  \n \n \n \n \n17 \n \n \n[7] Cambria, E., and White, B. (2014) proposed concept-level sentiment analysis techniques \nthat improved understanding of user emotions beyond simple positive and negative",
+      "start_char": 29840,
+      "end_char": 30323
+    },
+    "83": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0075",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        17
+      ],
+      "chunk_index": 75,
+      "text": "ser emotions beyond simple positive and negative \nclassifications. \n \n[8] Mohammad, S., and Turney, P. (2013) introduced emotion lexicons for detecting emotions \nin textual data. Their work laid the foundation for emotion-aware text analysis systems. \n \n[9] Acheampong, F., Nunoo-Mensah, H., and Chen, W. (2020) surveyed deep learning \ntechniques for sentiment analysis and demonstrated that transformer-based approaches \noutperform traditional machine learning methods.",
+      "start_char": 30273,
+      "end_char": 30747
+    },
+    "84": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0076",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        17
+      ],
+      "chunk_index": 76,
+      "text": "tperform traditional machine learning methods. \n \n[10] Hartmann, J., Heitmann, M., Siebert, C., and Schamp, C. (2023) showed that transformer-\nbased emotion detection models achieve high accuracy in customer feedback and complaint \nanalysis applications. \n \n3.1.3 Complaint Management and Customer Support Systems \n \n[11] Freshdesk (2023) provides a ticket-based complaint management platform that enables \norganizations to track and resolve customer issues. However, it lacks advanced emotion",
+      "start_char": 30697,
+      "end_char": 31192
+    },
+    "85": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0077",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        17
+      ],
+      "chunk_index": 77,
+      "text": "tomer issues. However, it lacks advanced emotion \ndetection and AI-powered prioritization capabilities. \n \n[12] Zendesk (2023) offers customer service and complaint management solutions with \nautomation features. While effective for ticket tracking, it has limited support for advanced \nNLP-based complaint analysis. \n \n[13] Salesforce Service Cloud (2023) provides enterprise-level customer relationship \nmanagement and complaint handling capabilities. However, many AI functionalities require",
+      "start_char": 31142,
+      "end_char": 31638
+    },
+    "86": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0078",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        17
+      ],
+      "chunk_index": 78,
+      "text": "lities. However, many AI functionalities require \npremium subscriptions and complex integrations. \n \n[14] Zoho Desk (2023) offers helpdesk automation and ticket management features. The \nplatform lacks sophisticated emotion-aware prioritization and intelligent response generation \nmechanisms. \n \n[15] IBM Watson Assistant (2023) provides AI-powered conversational support systems. \nAlthough effective for chatbot applications, it is not specifically designed for end-to-end",
+      "start_char": 31588,
+      "end_char": 32064
+    },
+    "87": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0079",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        17,
+        18
+      ],
+      "chunk_index": 79,
+      "text": ", it is not specifically designed for end-to-end \ncomplaint lifecycle management. SentriMail : Intelligent Complaint Management System  \n \nDepartment of Machine Learning  \n \n \n \n \n18 \n \n \n 3.1.4 Speech Recognition and Multilingual Processing \n \n[16] Radford, A., Kim, J., Hallacy, C., et al. (2022) introduced Whisper in \"Robust Speech \nRecognition via Large-Scale Weak Supervision.\" Whisper demonstrated highly accurate \nspeech-to-text conversion across multiple languages and accents.",
+      "start_char": 32014,
+      "end_char": 32504
+    },
+    "88": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0080",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        18
+      ],
+      "chunk_index": 80,
+      "text": "version across multiple languages and accents. \n \n[17] Joulin, A., Grave, E., Bojanowski, P., and Mikolov, T. (2017) developed FastText language \nidentification techniques capable of efficiently identifying multiple languages from text \nsamples. \n \n[18] Google Translate Research Team (2020) demonstrated the effectiveness of neural machine \ntranslation systems for multilingual communication and language conversion.",
+      "start_char": 32454,
+      "end_char": 32875
+    },
+    "89": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0081",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        18
+      ],
+      "chunk_index": 81,
+      "text": "lingual communication and language conversion. \n \n[19] Nakatani, S. (2010) proposed language detection techniques that remain widely used in \nmultilingual NLP applications. \n \n[20] Open-source translation frameworks such as Deep Translator have enabled organizations \nto process multilingual text efficiently without requiring extensive linguistic resources. \n \n3.1.5 AI-Based Response Generation and Automation",
+      "start_char": 32825,
+      "end_char": 33240
+    },
+    "90": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0082",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        18
+      ],
+      "chunk_index": 82,
+      "text": ".5 AI-Based Response Generation and Automation \n \n[21] Brown, T., Mann, B., Ryder, N., et al. (2020) demonstrated the capabilities of large \nlanguage models in \"Language Models are Few-Shot Learners.\" Their work showed that \ntransformer models can generate coherent and contextually relevant responses. \n \n[22] Ouyang, L., Wu, J., Jiang, X., et al. (2022) introduced instruction-tuned language models \ncapable of generating more helpful and human-like responses.",
+      "start_char": 33190,
+      "end_char": 33656
+    },
+    "91": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0083",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        18,
+        19
+      ],
+      "chunk_index": 83,
+      "text": "erating more helpful and human-like responses. \n \n[23] Chung, H., Hou, L., Longpre, S., et al. (2022) demonstrated the effectiveness of FLAN \nmodels in performing diverse NLP tasks including response generation and conversational \nassistance. \n \n[24] Wolf, T., Debut, L., Sanh, V., et al. (2020) developed the HuggingFace Transformers \nframework, making advanced NLP models accessible for practical applications. SentriMail : Intelligent Complaint Management System",
+      "start_char": 33606,
+      "end_char": 34076
+    },
+    "92": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0084",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        19
+      ],
+      "chunk_index": 84,
+      "text": "ail : Intelligent Complaint Management System  \n \nDepartment of Machine Learning  \n \n \n \n \n19 \n \n[25] FastAPI (2023) provides high-performance asynchronous APIs for deploying AI-powered \nweb applications and enterprise systems. \n \n3.2 Research Gap \n \nA review of existing literature and commercial complaint management systems reveals several \nsignificant limitations. Most traditional complaint management platforms focus primarily on",
+      "start_char": 34026,
+      "end_char": 34463
+    },
+    "93": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0085",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        19
+      ],
+      "chunk_index": 85,
+      "text": "omplaint management platforms focus primarily on \ncomplaint storage and tracking rather than intelligent analysis. Existing systems generally lack \nemotion-aware prioritization mechanisms and fail to understand the emotional intensity of \ncustomer complaints. Although some platforms provide basic automation features, they rarely \nintegrate sentiment analysis, emotion detection, multilingual processing, speech recognition, \nand AI-generated response suggestions within a single framework.",
+      "start_char": 34413,
+      "end_char": 34908
+    },
+    "94": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0086",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        19
+      ],
+      "chunk_index": 86,
+      "text": "esponse suggestions within a single framework. \n \nAnother important limitation is the lack of support for multilingual and audio-based \ncomplaints. Many systems require complaints to be submitted in a specific language and \nformat, creating barriers for users from diverse linguistic backgrounds. Furthermore, complaint \nprioritization is often performed manually, leading to inconsistencies and delays in resolving \ncritical issues.",
+      "start_char": 34858,
+      "end_char": 35295
+    },
+    "95": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0087",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        19
+      ],
+      "chunk_index": 87,
+      "text": "cies and delays in resolving \ncritical issues. \n \nMost commercial solutions also lack automated escalation mechanisms capable of identifying \nunresolved complaints and increasing their priority based on predefined rules. Additionally, \nexisting systems provide limited support for AI-assisted response generation, forcing \nadministrators to draft responses manually. \n \nTo address these gaps, SentriMail integrates speech-to-text conversion, multilingual",
+      "start_char": 35245,
+      "end_char": 35701
+    },
+    "96": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0088",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        19,
+        20
+      ],
+      "chunk_index": 88,
+      "text": "tegrates speech-to-text conversion, multilingual \ntranslation, sentiment analysis, emotion detection, AI-powered priority prediction, automated \nescalation, and intelligent response generation into a unified complaint management platform. \nThe proposed system aims to improve complaint resolution efficiency, enhance customer \nsatisfaction, and reduce manual effort through intelligent automation. SentriMail : Intelligent Complaint Management System  \n \nDepartment of Machine Learning  \n \n \n \n \n20",
+      "start_char": 35651,
+      "end_char": 36151
+    },
+    "97": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0089",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        20
+      ],
+      "chunk_index": 89,
+      "text": "Department of Machine Learning  \n \n \n \n \n20 \n \n4. SYSTEM REQUIREMENT SPECIFICATION \n4.1 Functional Requirements \n \n\u2022 The system shall allow users and administrators to register and log in securely. \n\u2022 The system shall accept complaints in both text and audio formats. \n\u2022 The system shall convert audio complaints into text using speech recognition. \n\u2022 The system shall detect and translate multiple languages automatically.",
+      "start_char": 36101,
+      "end_char": 36531
+    },
+    "98": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0090",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        20
+      ],
+      "chunk_index": 90,
+      "text": "and translate multiple languages automatically. \n\u2022 The system shall perform sentiment analysis and emotion detection on complaints. \n\u2022 The system shall assign complaint priorities based on complaint content. \n\u2022 The system shall generate AI-based response suggestions for administrators. \n\u2022 The system shall store and manage complaint records in a database. \n\u2022 The system shall allow users to track complaint status.",
+      "start_char": 36481,
+      "end_char": 36899
+    },
+    "99": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0091",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        20
+      ],
+      "chunk_index": 91,
+      "text": "tem shall allow users to track complaint status. \n\u2022 The system shall send notifications and automatically escalate unresolved complaints. \n \n4.2 Non-Functional Requirements \n \n   \u2022 Performance: The system shall provide fast complaint processing and response generation. \n\u2022 Reliability: The system shall operate continuously with minimal failures. \n\u2022 Scalability: The system shall support a growing number of users and complaints.",
+      "start_char": 36849,
+      "end_char": 37280
+    },
+    "100": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0092",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        20
+      ],
+      "chunk_index": 92,
+      "text": "upport a growing number of users and complaints. \n\u2022 Security: Authentication and authorization mechanisms shall protect user data. \n\u2022 Usability: The interface shall be simple and user-friendly. \n\u2022 Maintainability: System components shall be modular and easy to update. \n\u2022 Portability: The system shall run on multiple operating systems. \n\u2022 Availability: The system shall be accessible whenever required. \n\u2022 Accuracy: AI models shall provide reliable analysis and predictions.",
+      "start_char": 37230,
+      "end_char": 37707
+    },
+    "101": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0093",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        20,
+        21
+      ],
+      "chunk_index": 93,
+      "text": "shall provide reliable analysis and predictions. \n\u2022 Fault Tolerance: Backup mechanisms shall ensure uninterrupted operation. SentriMail : Intelligent Complaint Management System  \n \nDepartment of Machine Learning  \n \n \n \n \n21 \n \n4.3 Hardware Requirements \n \nComponent \nSpecification \nProcessor \nIntel Core i7 / AMD Ryzen 7 (8+ cores) or higher \nRAM \nMinimum 16 GB; 32 GB recommended for large corpora \nGPU (Optional) \nNVIDIA RTX 3050 or higher for faster AI inference \nStorage",
+      "start_char": 37657,
+      "end_char": 38135
+    },
+    "102": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0094",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        21
+      ],
+      "chunk_index": 94,
+      "text": "3050 or higher for faster AI inference \nStorage \n100 GB SSD for model weights, indices, and document storage \nNetwork \nBroadband internet for OpenAI API access and model downloads \n \n4.4 Software Requirements \n \nComponent \nTechnology \nVersion \nLanguage \nPython \n3.10+ \nBackend Framework:  \nFastAPI , Django  \nAbove 2.5 \nFrontend Technologies \nHTML, CSS, JavaScript, Jinja2 \n1.7.x / 0.4.x \nDataBase  \nMongoDB \n2.x \nAI Libraries \nHuggingFace \nTransformers, \nPyTorch \nNew version  \nDevelopment Tools",
+      "start_char": 38085,
+      "end_char": 38584
+    },
+    "103": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0095",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        21,
+        22
+      ],
+      "chunk_index": 95,
+      "text": "rmers, \nPyTorch \nNew version  \nDevelopment Tools \nVisual Studio Code, Git, GitHub \nLatest \nSpeech Recognition \nOpenAI Whisper \nLatest \nAPI Framework \nFastAPI \nLatest \nTranslation \n& \nLanguage \nDetection:  \nDeep Translator, LangDetect \n Latest \nScheduler \nAPScheduler \nLatest \nOperating System \nUbuntu 22.04 LTS / Windows 11 / \nmacOS 13+ \n\u2014 SentriMail : Intelligent Complaint Management System  \n \nDepartment of Machine Learning  \n \n \n \n \n22 \n \n5. SYSTEM DESIGN \n5.1 System Architecture",
+      "start_char": 38534,
+      "end_char": 39023
+    },
+    "104": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0096",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        22
+      ],
+      "chunk_index": 96,
+      "text": "2 \n \n5. SYSTEM DESIGN \n5.1 System Architecture \n \nThe architecture of SentriMail is designed as a multi-layered intelligent complaint \nmanagement system that integrates Artificial Intelligence and Natural Language \nProcessing techniques to automate complaint handling. The system consists of four major \nlayers: Presentation Layer, Application Layer, AI Processing Layer, and Data Layer. \n \nThe Presentation Layer provides interfaces for both users and administrators. Users can",
+      "start_char": 38973,
+      "end_char": 39453
+    },
+    "105": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0097",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        22
+      ],
+      "chunk_index": 97,
+      "text": "ces for both users and administrators. Users can \nregister, log in, submit complaints, upload audio files, and track complaint status. \nAdministrators can access complaint records, review AI analysis results, update \ncomplaint statuses, and resolve complaints through a dedicated dashboard. \n \nThe Application Layer is implemented using FastAPI and serves as the central processing \nunit of the system. It manages authentication, complaint submission, complaint tracking,",
+      "start_char": 39403,
+      "end_char": 39876
+    },
+    "106": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0098",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        22
+      ],
+      "chunk_index": 98,
+      "text": "ation, complaint submission, complaint tracking, \nnotification services, and communication between the frontend, AI modules, and \ndatabase. \n \nThe AI Processing Layer performs intelligent analysis of complaints. Audio complaints \nare converted into text using OpenAI Whisper. Language detection and translation \nmodules process multilingual complaints. DistilBERT performs sentiment analysis, \nDistilRoBERTa identifies emotions, and the priority prediction engine determines",
+      "start_char": 39826,
+      "end_char": 40302
+    },
+    "107": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0099",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        22
+      ],
+      "chunk_index": 99,
+      "text": "s, and the priority prediction engine determines \ncomplaint severity. FLAN-T5 generates response suggestions for administrators. \n \nThe Data Layer consists of MongoDB for storing complaint records, user information, \nadministrative actions, and system logs. A JSON-based fallback mechanism ensures \nsystem availability during database failures. APScheduler continuously monitors \nunresolved complaints and performs automatic escalation when necessary.",
+      "start_char": 40252,
+      "end_char": 40707
+    },
+    "108": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0100",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        22,
+        23,
+        24
+      ],
+      "chunk_index": 100,
+      "text": "performs automatic escalation when necessary. \n \nThe interaction among these layers enables efficient complaint processing, faster \nresolution, improved prioritization, and enhanced customer satisfaction. SentriMail : Intelligent Complaint Management System  \n \nDepartment of Machine Learning  \n \n \n \n \n23 SentriMail : Intelligent Complaint Management System  \n \nDepartment of Machine Learning  \n \n \n \n \n24 \n \n5.2 Proposed Methodology",
+      "start_char": 40657,
+      "end_char": 41096
+    },
+    "109": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0101",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        24
+      ],
+      "chunk_index": 101,
+      "text": "rning  \n \n \n \n \n24 \n \n5.2 Proposed Methodology \n \nThe proposed methodology of SentriMail is designed to automate the complete complaint \nmanagement lifecycle using Artificial Intelligence, Natural Language Processing, and \nPredictive Analytics. The system aims to reduce manual effort, improve complaint \nprioritization, and enhance customer satisfaction by intelligently analyzing complaints and \nassisting administrators in resolving them efficiently. The methodology consists of multiple",
+      "start_char": 41046,
+      "end_char": 41538
+    },
+    "110": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0102",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        24
+      ],
+      "chunk_index": 102,
+      "text": "fficiently. The methodology consists of multiple \nstages that work together to process complaints from submission to resolution. \n \nThe process begins when a user accesses the SentriMail web application and logs into the \nsystem. After successful authentication, the user can submit a complaint either in text format or \naudio format. Providing support for both text and audio complaints ensures accessibility and",
+      "start_char": 41488,
+      "end_char": 41903
+    },
+    "111": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0103",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        24
+      ],
+      "chunk_index": 103,
+      "text": "t and audio complaints ensures accessibility and \nconvenience for users with different communication preferences. Once the complaint is \nsubmitted, it is forwarded to the complaint processing module for further analysis. \n \nIf the complaint is submitted as an audio recording, the system first performs speech-to-text \nconversion using OpenAI Whisper. This technology converts spoken language into textual form",
+      "start_char": 41853,
+      "end_char": 42265
+    },
+    "112": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0104",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        24
+      ],
+      "chunk_index": 104,
+      "text": "ology converts spoken language into textual form \nwhile maintaining high accuracy across different accents and languages. The generated text is \nthen passed to the subsequent processing stages. If the complaint is already submitted as text, \nthe system directly proceeds to the next stage without requiring speech conversion. \n \nAfter obtaining the complaint text, the system performs automatic language detection using",
+      "start_char": 42215,
+      "end_char": 42636
+    },
+    "113": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0105",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        24
+      ],
+      "chunk_index": 105,
+      "text": "stem performs automatic language detection using \nlanguage identification algorithms. Since organizations may receive complaints from users \nspeaking different languages, language detection helps determine the language used in the \ncomplaint. If the detected language is not English, the system automatically translates the \ncomplaint into English using a translation service. This multilingual capability allows the",
+      "start_char": 42586,
+      "end_char": 43004
+    },
+    "114": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0106",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        24
+      ],
+      "chunk_index": 106,
+      "text": "service. This multilingual capability allows the \nsystem to process complaints consistently regardless of the user's native language. \n \nThe translated complaint text is then analyzed using Natural Language Processing techniques. \nThe first stage of analysis is sentiment analysis, where the DistilBERT model examines the \ncomplaint content and determines whether the sentiment expressed by the user is positive,",
+      "start_char": 42954,
+      "end_char": 43368
+    },
+    "115": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0107",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        24,
+        25
+      ],
+      "chunk_index": 107,
+      "text": "the sentiment expressed by the user is positive, \nnegative, or neutral. Sentiment analysis provides valuable insights into customer satisfaction \nlevels and helps identify complaints that require immediate attention. SentriMail : Intelligent Complaint Management System  \n \nDepartment of Machine Learning  \n \n \n \n \n25 \n \nFollowing sentiment analysis, the complaint undergoes emotion detection using the \nDistilRoBERTa model. Emotion detection enables the system to identify emotional states such",
+      "start_char": 43318,
+      "end_char": 43815
+    },
+    "116": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0108",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        25
+      ],
+      "chunk_index": 108,
+      "text": "les the system to identify emotional states such \nas anger, sadness, fear, surprise, disgust, and joy. Understanding customer emotions provides \ndeeper insights into the severity of issues and allows the system to distinguish between routine \ncomplaints and highly critical situations. Complaints expressing strong negative emotions are \ngenerally treated with higher urgency. \n \nOnce sentiment and emotion information are obtained, the priority prediction module evaluates",
+      "start_char": 43765,
+      "end_char": 44240
+    },
+    "117": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0109",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        25
+      ],
+      "chunk_index": 109,
+      "text": "tained, the priority prediction module evaluates \nthe complaint. This module combines sentiment scores, emotional intensity, urgency keywords, \nand predefined business rules to classify complaints into different priority categories such as \nLow, Medium, High, and Critical. Automated prioritization ensures that the most important \ncomplaints are addressed first, reducing delays in resolving critical customer issues.",
+      "start_char": 44190,
+      "end_char": 44612
+    },
+    "118": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0110",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        25
+      ],
+      "chunk_index": 110,
+      "text": "delays in resolving critical customer issues. \n \nAfter assigning a priority level, the system generates an AI-powered response suggestion using \nthe FLAN-T5 language model. The generated response provides administrators with a \ncontextual and professional recommendation that can be used as a starting point for customer \ncommunication. This feature reduces response preparation time and helps maintain consistency",
+      "start_char": 44562,
+      "end_char": 44979
+    },
+    "119": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0111",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        25
+      ],
+      "chunk_index": 111,
+      "text": "preparation time and helps maintain consistency \nin customer interactions. Administrators can review, modify, or directly use the suggested \nresponse according to organizational requirements. \n \nThe processed complaint, along with sentiment scores, emotion labels, priority levels, \ntimestamps, and user information, is then stored in the MongoDB database. MongoDB provides \nflexible and scalable storage for managing large numbers of complaints and associated",
+      "start_char": 44929,
+      "end_char": 45392
+    },
+    "120": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0112",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        25
+      ],
+      "chunk_index": 112,
+      "text": "aging large numbers of complaints and associated \nmetadata. To improve reliability and fault tolerance, the system also maintains a JSON-based \nbackup storage mechanism that can be used whenever database connectivity issues occur. \n \nAdministrators access complaints through a dedicated dashboard where they can review \ncomplaint details, monitor priorities, update complaint status, and provide resolutions. The",
+      "start_char": 45342,
+      "end_char": 45756
+    },
+    "121": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0113",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        25,
+        26
+      ],
+      "chunk_index": 113,
+      "text": "e complaint status, and provide resolutions. The \ndashboard offers a centralized view of all complaint records, enabling efficient complaint \nmanagement and decision-making. Administrators can track the progress of complaints and \ntake appropriate actions based on priority levels and customer requirements. SentriMail : Intelligent Complaint Management System  \n \nDepartment of Machine Learning  \n \n \n \n \n26",
+      "start_char": 45706,
+      "end_char": 46118
+    },
+    "122": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0114",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        26
+      ],
+      "chunk_index": 114,
+      "text": "Department of Machine Learning  \n \n \n \n \n26 \n \nTo ensure that important complaints are not overlooked, SentriMail implements an automated \nescalation mechanism using APScheduler. The scheduler continuously monitors unresolved \ncomplaints and compares their resolution times against predefined Service Level Agreement \n(SLA) thresholds. If a complaint remains unresolved beyond the permitted duration, the system",
+      "start_char": 46068,
+      "end_char": 46484
+    },
+    "123": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0115",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        26
+      ],
+      "chunk_index": 115,
+      "text": "solved beyond the permitted duration, the system \nautomatically escalates its priority and notifies administrators. This mechanism helps \norganizations maintain service quality and meet customer expectations. \n \nFinally, once a complaint is resolved, the notification module sends status updates and \nresolution details to the user through email. Users can also track complaint progress through \nthe web portal at any time. The complaint is then marked as closed and archived for future",
+      "start_char": 46434,
+      "end_char": 46922
+    },
+    "124": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0116",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        26
+      ],
+      "chunk_index": 116,
+      "text": "is then marked as closed and archived for future \nreference, reporting, and analysis.Through the integration of speech recognition, multilingual \nprocessing, sentiment analysis, emotion detection, AI-driven prioritization, automated \nescalation, and intelligent response generation, the proposed methodology provides a \ncomprehensive and efficient approach to modern complaint management. The methodology \nenhances operational efficiency, reduces manual workload, improves response quality, and",
+      "start_char": 46872,
+      "end_char": 47368
+    },
+    "125": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0117",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        26,
+        27,
+        28
+      ],
+      "chunk_index": 117,
+      "text": "manual workload, improves response quality, and \nensures timely resolution of customer concerns. SentriMail : Intelligent Complaint Management System  \n \nDepartment of Machine Learning  \n \n \n \n \n27 SentriMail : Intelligent Complaint Management System  \n \nDepartment of Machine Learning  \n \n \n \n \n28 \n \n5.3 Detailed Design \n       5.3.1 Complaint  processing  and Model Coordination \n \nSentriMail employs a modular architecture in which different components communicate through a",
+      "start_char": 47318,
+      "end_char": 47799
+    },
+    "126": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0118",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        28
+      ],
+      "chunk_index": 118,
+      "text": "which different components communicate through a \ncentralized backend service developed using FastAPI. When a user submits a complaint, the Complaint \nManagement Module acts as the primary coordinator and forwards the complaint through multiple \nprocessing stages. If the complaint is submitted in audio format, it is first processed by the speech-to-text \nmodule. The resulting text is then passed to the language detection and translation modules. After",
+      "start_char": 47749,
+      "end_char": 48206
+    },
+    "127": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0119",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        28
+      ],
+      "chunk_index": 119,
+      "text": "anguage detection and translation modules. After \npreprocessing, the complaint is analyzed by the sentiment analysis and emotion detection models. The \noutputs generated by these modules are forwarded to the priority prediction engine, which determines the \nurgency level of the complaint. Finally, the processed complaint is stored in the database and made \navailable to administrators for review and resolution. This coordinated workflow ensures smooth",
+      "start_char": 48156,
+      "end_char": 48612
+    },
+    "128": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0120",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        28
+      ],
+      "chunk_index": 120,
+      "text": "lution. This coordinated workflow ensures smooth \ncommunication among all system components and enables efficient complaint processing. \n \n5.3.1 \nData Storage and Context Management \n \nThe system utilizes MongoDB as the primary database for storing user information, complaint records, \nAI analysis results, status updates, and administrative actions. Each complaint record contains complaint",
+      "start_char": 48562,
+      "end_char": 48956
+    },
+    "129": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0121",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        28
+      ],
+      "chunk_index": 121,
+      "text": "ctions. Each complaint record contains complaint \ndetails, timestamps, sentiment scores, detected emotions, assigned priority levels, and resolution history. \nTo improve reliability, the system also maintains a JSON-based backup storage mechanism that preserves \nessential information in case of database connectivity failures. The stored complaint data serves as a \nknowledge repository that enables efficient complaint tracking, retrieval, auditing, and reporting. Future",
+      "start_char": 48906,
+      "end_char": 49381
+    },
+    "130": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0122",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        28
+      ],
+      "chunk_index": 122,
+      "text": "king, retrieval, auditing, and reporting. Future \nenhancements may include conversational memory and historical complaint analysis to support advanced \npredictive analytics and personalized customer support. \n \n5.3.2 \nScalability Design \n \nThe architecture of SentriMail is designed to support future growth in the number of users and complaints. \nThe modular design allows individual components such as speech recognition, sentiment analysis,",
+      "start_char": 49331,
+      "end_char": 49776
+    },
+    "131": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0123",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        28
+      ],
+      "chunk_index": 123,
+      "text": "such as speech recognition, sentiment analysis, \nemotion detection, and response generation to be updated or scaled independently. MongoDB provides \nscalable document-based storage capable of handling large volumes of complaint data. The FastAPI \nframework supports asynchronous request processing, enabling efficient handling of multiple user \nrequests simultaneously. AI models can be deployed on dedicated servers or cloud environments to",
+      "start_char": 49726,
+      "end_char": 50170
+    },
+    "132": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0124",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        28,
+        29
+      ],
+      "chunk_index": 124,
+      "text": "ed on dedicated servers or cloud environments to \nimprove processing speed and support larger workloads. The system can also be integrated with load \nbalancing and cloud infrastructure to support enterprise-scale deployments. SentriMail : Intelligent Complaint Management System  \n \nDepartment of Machine Learning  \n \n \n \n \n29 \n \n \n \n \n \n5.3.3 \nIntelligent Prioritization and Automated Escalation",
+      "start_char": 50120,
+      "end_char": 50521
+    },
+    "133": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0125",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        29
+      ],
+      "chunk_index": 125,
+      "text": "igent Prioritization and Automated Escalation  \n \nOne of the key features of SentriMail is its intelligent complaint prioritization and escalation mechanism. \nThe system combines sentiment analysis results, detected emotions, and urgency indicators to classify \ncomplaints into Low, Medium, High, and Critical priority levels. Complaints expressing strong negative \nsentiment or emotions such as anger and frustration are assigned higher priority. APScheduler",
+      "start_char": 50471,
+      "end_char": 50932
+    },
+    "134": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0126",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        29
+      ],
+      "chunk_index": 126,
+      "text": "ration are assigned higher priority. APScheduler \ncontinuously monitors unresolved complaints and compares their resolution times against predefined \nService Level Agreement (SLA) thresholds. If a complaint remains unresolved beyond the allowed time, \nthe system automatically escalates its priority and notifies administrators. This mechanism helps ensure \ntimely resolution of critical complaints, reduces the risk of overlooked issues, and improves overall",
+      "start_char": 50882,
+      "end_char": 51343
+    },
+    "135": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0127",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        29,
+        30
+      ],
+      "chunk_index": 127,
+      "text": "risk of overlooked issues, and improves overall \ncustomer satisfaction. SentriMail : Intelligent Complaint Management System  \n \nDepartment of Machine Learning  \n \n \n \n \n30 \n \n5.3.1 Use Case Diagram \nThe Use Case Diagram illustrates the interactions between external actors and the \nSentriMail system. The primary actors are the User and the Administrator. Users can \nregister, log in, submit complaints, upload audio complaints, track complaint status, and",
+      "start_char": 51293,
+      "end_char": 51753
+    },
+    "136": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0128",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        30
+      ],
+      "chunk_index": 128,
+      "text": "ad audio complaints, track complaint status, and \nreceive notifications. Administrators can log in, review complaints, analyze complaint \ndetails, update complaint status, generate reports, and resolve complaints. \nThe diagram highlights the functionalities provided by the system and shows how \ndifferent actors interact with the complaint management process. It serves as a high-level \nrepresentation of the system's functional requirements and helps identify the major",
+      "start_char": 51703,
+      "end_char": 52176
+    },
+    "137": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0129",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        30,
+        31,
+        32
+      ],
+      "chunk_index": 129,
+      "text": "tional requirements and helps identify the major \nservices offered by SentriMail. SentriMail : Intelligent Complaint Management System  \n \nDepartment of Machine Learning  \n \n \n \n \n31 SentriMail : Intelligent Complaint Management System  \n \nDepartment of Machine Learning  \n \n \n \n \n32 \n \n5.3.2 Activity Diagram \nThe Activity Diagram represents the workflow followed during complaint processing. The \nprocess begins when a user submits a complaint through the web interface. If the complaint",
+      "start_char": 52126,
+      "end_char": 52617
+    },
+    "138": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0130",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        32
+      ],
+      "chunk_index": 130,
+      "text": "aint through the web interface. If the complaint \nis provided as an audio recording, it is converted into text using the speech-to-text module. \nThe system then performs language detection and translation if necessary. \nThe complaint undergoes sentiment analysis, emotion detection, and priority prediction \nbefore being stored in the database. Administrators review the complaint and take \nappropriate actions. If the complaint remains unresolved beyond predefined limits, the",
+      "start_char": 52567,
+      "end_char": 53046
+    },
+    "139": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0131",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        32,
+        33,
+        34
+      ],
+      "chunk_index": 131,
+      "text": "remains unresolved beyond predefined limits, the \nescalation module increases its priority. Finally, the user receives status updates and \nresolution notifications. The activity diagram clearly illustrates the sequence of operations \nperformed by the system. SentriMail : Intelligent Complaint Management System  \n \nDepartment of Machine Learning  \n \n \n \n \n33 SentriMail : Intelligent Complaint Management System  \n \nDepartment of Machine Learning  \n \n \n \n \n34 \n \n5.3.3 Class Diagram",
+      "start_char": 52996,
+      "end_char": 53483
+    },
+    "140": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0132",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        34
+      ],
+      "chunk_index": 132,
+      "text": "e Learning  \n \n \n \n \n34 \n \n5.3.3 Class Diagram \n \nThe Class Diagram represents the static structure of the SentriMail system by showing classes, \nattributes, methods, and relationships among system entities. The major classes include User, \nAdmin, Complaint, AIEngine, Notification, Database, and Scheduler. \nThe User class is responsible for registration, login, and complaint submission. The Admin \nclass manages complaint review and resolution activities. The Complaint class stores",
+      "start_char": 53433,
+      "end_char": 53920
+    },
+    "141": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0133",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        34,
+        35
+      ],
+      "chunk_index": 133,
+      "text": "esolution activities. The Complaint class stores \ncomplaint-related information such as description, status, priority, and timestamps. The \nAIEngine class performs language detection, translation, sentiment analysis, emotion \ndetection, and response generation. The Database class manages storage operations, while the \nScheduler class handles complaint escalation. These classes collectively form the foundation \nof the system architecture. SentriMail : Intelligent Complaint Management System",
+      "start_char": 53870,
+      "end_char": 54369
+    },
+    "142": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0134",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        35,
+        36
+      ],
+      "chunk_index": 134,
+      "text": "ail : Intelligent Complaint Management System  \n \nDepartment of Machine Learning  \n \n \n \n \n35 \n \n5.3.5 State Diagram SentriMail : Intelligent Complaint Management System  \n \nDepartment of Machine Learning  \n \n \n \n \n36 \n \n6. Expected Outcome and Future Work \n6.1 Expected Outcome \n \n \n \nThe expected outcome of SentriMail is the development of an intelligent and automated \ncomplaint management system capable of improving the efficiency and effectiveness of",
+      "start_char": 54319,
+      "end_char": 54778
+    },
+    "143": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0135",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        36
+      ],
+      "chunk_index": 135,
+      "text": "of improving the efficiency and effectiveness of \ncomplaint handling processes. The system is designed to reduce the manual effort involved in \nanalyzing, prioritizing, and resolving customer complaints by leveraging Artificial Intelligence \nand Natural Language Processing techniques. \n \nThrough sentiment analysis and emotion detection, the system will be able to understand \ncustomer concerns more accurately and identify complaints that require immediate attention. The",
+      "start_char": 54728,
+      "end_char": 55203
+    },
+    "144": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0136",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        36
+      ],
+      "chunk_index": 136,
+      "text": "complaints that require immediate attention. The \npriority prediction mechanism will ensure that critical complaints are handled promptly, thereby \nimproving response times and customer satisfaction. The integration of speech-to-text \nconversion and multilingual support will enable users to submit complaints in different languages \nand formats, making the system more accessible and user-friendly. \n \nThe AI-powered response generation module is expected to assist administrators in preparing",
+      "start_char": 55153,
+      "end_char": 55649
+    },
+    "145": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0137",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        36
+      ],
+      "chunk_index": 137,
+      "text": "s expected to assist administrators in preparing \nprofessional and context-aware responses, reducing response preparation time and improving \ncommunication consistency. The automated escalation mechanism will help organizations meet \nService Level Agreement (SLA) requirements by ensuring that unresolved complaints are not \noverlooked. \n \nOverall, SentriMail is expected to enhance operational efficiency, improve complaint resolution",
+      "start_char": 55599,
+      "end_char": 56036
+    },
+    "146": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0138",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        36,
+        37
+      ],
+      "chunk_index": 138,
+      "text": "ational efficiency, improve complaint resolution \nspeed, reduce administrative workload, and provide a better experience for both customers and \nsupport teams. The project demonstrates the practical application of Artificial Intelligence in \nmodern customer support and grievance management systems. SentriMail : Intelligent Complaint Management System  \n \nDepartment of Machine Learning  \n \n \n \n \n37 \n \n6.2 Future Work",
+      "start_char": 55986,
+      "end_char": 56411
+    },
+    "147": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0139",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        37
+      ],
+      "chunk_index": 139,
+      "text": "ine Learning  \n \n \n \n \n37 \n \n6.2 Future Work \n \n \nAlthough SentriMail provides a comprehensive solution for complaint management, several \nenhancements can be incorporated in future versions to further improve its capabilities and \nperformance. One possible enhancement is the development of a dedicated mobile application that \nallows users to submit and track complaints from smartphones and tablets. \n \nFuture versions of the system may include integration with Customer Relationship Management",
+      "start_char": 56361,
+      "end_char": 56860
+    },
+    "148": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0140",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        37
+      ],
+      "chunk_index": 140,
+      "text": "ntegration with Customer Relationship Management \n(CRM) platforms and enterprise service management tools to enable seamless communication between \ndifferent organizational departments. Social media integration can also be implemented to \nautomatically collect and analyze complaints posted on platforms such as Twitter, Facebook, and \nInstagram. \n \nAdvanced predictive analytics techniques can be incorporated to forecast complaint trends, identify",
+      "start_char": 56810,
+      "end_char": 57261
+    },
+    "149": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0141",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        37
+      ],
+      "chunk_index": 141,
+      "text": "orporated to forecast complaint trends, identify \nrecurring issues, and support proactive decision-making. Real-time dashboards and business \nintelligence tools may be added to provide detailed insights into complaint patterns and organizational \nperformance. \n \nThe system can also be deployed on cloud platforms to improve scalability, availability, and fault \ntolerance. Additional AI capabilities such as chatbot-based customer support, voice assistants, and",
+      "start_char": 57211,
+      "end_char": 57675
+    },
+    "150": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0142",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        37,
+        38
+      ],
+      "chunk_index": 142,
+      "text": "ot-based customer support, voice assistants, and \nexplainable AI techniques can further enhance the transparency and usability of the system. \n \nThese future enhancements will transform SentriMail into a more intelligent, scalable, and enterprise-\nready complaint management platform capable of addressing the evolving needs of modern \norganizations. SentriMail : Intelligent Complaint Management System  \n \nDepartment of Machine Learning  \n \n \n \n \n38 \n \n7. CONCLUSION",
+      "start_char": 57625,
+      "end_char": 58097
+    },
+    "151": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0143",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        38
+      ],
+      "chunk_index": 143,
+      "text": "Machine Learning  \n \n \n \n \n38 \n \n7. CONCLUSION \n \nThe SentriMail project presents an intelligent complaint management system that utilizes Artificial \nIntelligence, Machine Learning, and Natural Language Processing techniques to improve the efficiency \nof complaint handling processes. Traditional complaint management systems often rely on manual \nanalysis, prioritization, and resolution, which can lead to delays, inconsistencies, and increased",
+      "start_char": 58047,
+      "end_char": 58496
+    },
+    "152": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0144",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        38
+      ],
+      "chunk_index": 144,
+      "text": "n lead to delays, inconsistencies, and increased \nworkload for support teams. The proposed system addresses these challenges by introducing automated \ncomplaint analysis, intelligent prioritization, multilingual support, and AI-assisted response generation. \n \nThe system integrates several advanced technologies including OpenAI Whisper for speech-to-text \nconversion, language detection and translation modules for multilingual processing, DistilBERT for",
+      "start_char": 58446,
+      "end_char": 58904
+    },
+    "153": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0145",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        38
+      ],
+      "chunk_index": 145,
+      "text": "ules for multilingual processing, DistilBERT for \nsentiment analysis, DistilRoBERTa for emotion detection, and FLAN-T5 for response generation. These \ntechnologies work together to analyze complaint content, identify customer emotions, determine \ncomplaint urgency, and assist administrators in making informed decisions. The implementation of \nautomated escalation mechanisms further ensures that critical complaints receive timely attention and \nresolution.",
+      "start_char": 58854,
+      "end_char": 59317
+    },
+    "154": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0146",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        38
+      ],
+      "chunk_index": 146,
+      "text": "ints receive timely attention and \nresolution. \n \nThe proposed solution provides numerous benefits such as reduced manual effort, faster complaint \nprocessing, improved prioritization accuracy, enhanced customer satisfaction, and better utilization of \norganizational resources. By supporting both text and audio complaints, the system increases \naccessibility and usability for a wider range of users. The modular architecture of the system also enables",
+      "start_char": 59267,
+      "end_char": 59723
+    },
+    "155": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0147",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        38
+      ],
+      "chunk_index": 147,
+      "text": "modular architecture of the system also enables \nfuture enhancements and scalability for enterprise-level deployments. \n \nIn conclusion, SentriMail demonstrates how Artificial Intelligence can be effectively applied to modern \ncomplaint management systems to improve service quality, operational efficiency, and customer \nexperience. The project provides a strong foundation for the development of intelligent customer support",
+      "start_char": 59673,
+      "end_char": 60102
+    },
+    "156": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0148",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        38,
+        39
+      ],
+      "chunk_index": 148,
+      "text": "the development of intelligent customer support \nplatforms and highlights the potential of AI-driven automation in addressing real-world organizational \nchallenges. With further enhancements and integration capabilities, SentriMail can evolve into a \ncomprehensive enterprise solution for customer grievance management and support services. SentriMail : Intelligent Complaint Management System  \n \nDepartment of Machine Learning  \n \n \n \n \n39 \n \n8. REFERENCES",
+      "start_char": 60052,
+      "end_char": 60517
+    },
+    "157": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0149",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        39
+      ],
+      "chunk_index": 149,
+      "text": "chine Learning  \n \n \n \n \n39 \n \n8. REFERENCES \n \n \n[1] A. Vaswani, N. Shazeer, N. Parmar, et al., \u201cAttention Is All You Need,\u201d Advances in Neural \nInformation Processing Systems, vol. 30, pp. 5998\u20136008, 2017. \n \n[2] J. Devlin, M. W. Chang, K. Lee, and K. Toutanova, \u201cBERT: Pre-training of Deep Bidirectional \nTransformers for Language Understanding,\u201d NAACL-HLT, pp. 4171\u20134186, 2019. \n \n[3] V. Sanh, L. Debut, J. Chaumond, and T. Wolf, \u201cDistilBERT, a Distilled Version of BERT,\u201d",
+      "start_char": 60467,
+      "end_char": 60945
+    },
+    "158": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0150",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        39
+      ],
+      "chunk_index": 150,
+      "text": "Wolf, \u201cDistilBERT, a Distilled Version of BERT,\u201d \nNeurIPS Workshop, 2019. \n \n[4] Y. Liu, M. Ott, N. Goyal, et al., \u201cRoBERTa: A Robustly Optimized BERT Pretraining \nApproach,\u201d arXiv:1907.11692, 2019. \n \n[5] J. Hartmann, \u201cEmotion English DistilRoBERTa Model for Emotion Classification,\u201d Hugging \nFace Repository, 2022. \n \n[6] C. Raffel, N. Shazeer, A. Roberts, et al., \u201cExploring the Limits of Transfer Learning with a \nUnified Text-to-Text Transformer,\u201d JMLR, vol. 21, no. 140, pp. 1\u201367, 2020.",
+      "start_char": 60895,
+      "end_char": 61391
+    },
+    "159": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0151",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        39
+      ],
+      "chunk_index": 151,
+      "text": "rmer,\u201d JMLR, vol. 21, no. 140, pp. 1\u201367, 2020. \n \n[7] A. Radford, J. Kim, C. Hallacy, et al., \u201cRobust Speech Recognition via Large-Scale Weak \nSupervision,\u201d OpenAI Whisper, 2022. \n \n[8] T. Brown, B. Mann, N. Ryder, et al., \u201cLanguage Models are Few-Shot Learners,\u201d NeurIPS, \n2020. \n \n[9] L. Ouyang, J. Wu, X. Jiang, et al., \u201cTraining Language Models to Follow Instructions with \nHuman Feedback,\u201d NeurIPS, 2022.",
+      "start_char": 61341,
+      "end_char": 61754
+    },
+    "160": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0152",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        39
+      ],
+      "chunk_index": 152,
+      "text": "ructions with \nHuman Feedback,\u201d NeurIPS, 2022. \n \n[10] H. Chung, L. Hou, S. Longpre, et al., \u201cScaling Instruction-Finetuned Language Models,\u201d \narXiv:2210.11416, 2022. \n \n[11] B. Pang and L. Lee, \u201cOpinion Mining and Sentiment Analysis,\u201d Foundations and Trends in \nInformation Retrieval, vol. 2, no. 1\u20132, pp. 1\u2013135, 2008. \n \n[12] E. Cambria and B. White, \u201cJumping NLP Curves: A Review of Natural Language Processing",
+      "start_char": 61704,
+      "end_char": 62119
+    },
+    "161": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0153",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        39
+      ],
+      "chunk_index": 153,
+      "text": "Curves: A Review of Natural Language Processing \nResearch,\u201d IEEE Computational Intelligence Magazine, vol. 9, no. 2, pp. 48\u201357, 2014. \n \n[13] S. Mohammad and P. Turney, \u201cCrowdsourcing a Word\u2013Emotion Association Lexicon,\u201d \nComputational Intelligence, vol. 29, no. 3, pp. 436\u2013465, 2013. \n \n[14] F. Acheampong, H. Nunoo-Mensah, and W. Chen, \u201cTransformer Models for Text-Based",
+      "start_char": 62069,
+      "end_char": 62444
+    },
+    "162": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0154",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        39,
+        40
+      ],
+      "chunk_index": 154,
+      "text": "and W. Chen, \u201cTransformer Models for Text-Based \nEmotion Detection,\u201d Artificial Intelligence Review, vol. 54, pp. 5789\u20135829, 2021. SentriMail : Intelligent Complaint Management System  \n \nDepartment of Machine Learning  \n \n \n \n \n40 \n \n[15] T. Wolf, L. Debut, V. Sanh, et al., \u201cTransformers: State-of-the-Art Natural Language \nProcessing,\u201d EMNLP, pp. 38\u201345, 2020. \n \n[16] MongoDB Inc., \u201cMongoDB Documentation,\u201d 2024. \n \n \n[17] FastAPI Team, \u201cFastAPI Framework Documentation,\u201d 2024.",
+      "start_char": 62394,
+      "end_char": 62879
+    },
+    "163": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0155",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        40
+      ],
+      "chunk_index": 155,
+      "text": "Team, \u201cFastAPI Framework Documentation,\u201d 2024. \n \n[18] Hugging Face, \u201cTransformers Documentation,\u201d 2024. \n \n[19] OpenAI, \u201cWhisper Speech Recognition Documentation,\u201d 2024. \n \n[20] APScheduler Developers, \u201cAdvanced Python Scheduler Documentation,\u201d 2024. \n \n[21] Deep Translator Documentation, \u201cLanguage Translation Framework for Python,\u201d 2024. \n \n[22] LangDetect Library Documentation, \u201cLanguage Detection in Python,\u201d 2024. \n \n[23] Freshworks Inc., \u201cFreshdesk Customer Support Platform,\u201d 2024.",
+      "start_char": 62829,
+      "end_char": 63324
+    },
+    "164": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0156",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        40
+      ],
+      "chunk_index": 156,
+      "text": ", \u201cFreshdesk Customer Support Platform,\u201d 2024. \n \n[24] Zendesk Inc., \u201cZendesk Customer Service Solution,\u201d 2024. \n \n[25] Salesforce Inc., \u201cSalesforce Service Cloud Documentation,\u201d 2024. \n \n[26] Zoho Corporation, \u201cZoho Desk User Guide,\u201d 2024. \n \n[27] IBM Corporation, \u201cIBM Watson Assistant Documentation,\u201d 2024. \n \n[28] Google AI Research, \u201cNeural Machine Translation and Sequence Learning,\u201d Google Research \nPublications, 2020.",
+      "start_char": 63274,
+      "end_char": 63704
+    },
+    "165": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0157",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        40,
+        41
+      ],
+      "chunk_index": 157,
+      "text": "earning,\u201d Google Research \nPublications, 2020. \n \n[29] N. Reimers and I. Gurevych, \u201cSentence-BERT: Sentence Embeddings using Siamese BERT \nNetworks,\u201d EMNLP, 2019. \n \n[30] A. Joulin, E. Grave, P. Bojanowski, and T. Mikolov, \u201cBag of Tricks for Efficient Text \nClassification,\u201d EACL, 2017. SentriMail : Intelligent Complaint Management System  \n \nDepartment of Machine Learning  \n \n \n \n \n41 \n \nPage 1 of 32 - Cover Page \nSubmission \nID \ntrn:oid:::3618:138803637",
+      "start_char": 63654,
+      "end_char": 64148
+    },
+    "166": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0158",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        41,
+        42
+      ],
+      "chunk_index": 158,
+      "text": "3618:138803637 \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nSentrimail_Report.pdf \n BMS Institute of Technology, Bengaluru \n \n \nDocument Details \n \nSubmission \nID \ntrn:oid:::3618:138803637 \nSubmission Date \nMay 13, 2026, 4:34 PM GMT+5:30 \n \nDownload Date \nMay 13, 2026, 4:38 PM GMT+5:30 \n \nFile \nName \nSentrimail_Report.pdf \nFile Size \n287.0 KB \n \n \n \n \n \n26 Pages \n \n9,668 Words \n \n58,024 \nCharacters SentriMail : Intelligent Complaint Management System  \n \nDepartment of Machine Learning  \n \n \n \n \n42",
+      "start_char": 64098,
+      "end_char": 64598
+    },
+    "167": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0159",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        42,
+        43
+      ],
+      "chunk_index": 159,
+      "text": "epartment of Machine Learning  \n \n \n \n \n42 \n \n \n \n \n \n \n \n \n \n \nPage 1 of 32 - Cover Page \nSubmission \nID \ntrn:oid:::3618:138803637 SentriMail : Intelligent Complaint Management System  \n \nDepartment of Machine Learning  \n \n \n \n \n43 \n \nPage 2 of 32 - Integrity Overview \nSubmission \nID \ntrn:oid:::3618:138803637 \n \n \n7% Overall Similarity \nThe combined total of all matches, including overlapping sources, for each database. \n \nFiltered from the Report \n Bibliography",
+      "start_char": 64548,
+      "end_char": 65017
+    },
+    "168": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0160",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        43
+      ],
+      "chunk_index": 160,
+      "text": "base. \n \nFiltered from the Report \n Bibliography \n Small Matches (less than 8 words) \n \n \nMatch Groups \n 47 Not Cited or Quoted 5% \nMatches with neither in-text citation nor quotation \nmarks \n 1 Missing Quotations 0% \nMatches that are still very similar to source material \n 13 Missing Citation 1% \nMatches that have quotation marks, but no in-text \ncitation \n 1 Cited and Quoted 0% \nMatches with in-text citation present, but no quotation \nmarks \nTop Sources \n \n6\n% \nInternet sources \n5\n%",
+      "start_char": 64967,
+      "end_char": 65458
+    },
+    "169": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0161",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        43,
+        44,
+        45
+      ],
+      "chunk_index": 161,
+      "text": "marks \nTop Sources \n \n6\n% \nInternet sources \n5\n% \nPublications \n0\n% \n \nSubmitted works (Student \nPapers) \n \n \nIntegrity Flags \n0 Integrity Flags for Review \nNo suspicious text manipulations found. SentriMail : Intelligent Complaint Management System  \n \nDepartment of Machine Learning  \n \n \n \n \n44 \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nPage 2 of 32 - Integrity Overview \nSubmission \nID \ntrn:oid:::3618:138803637 SentriMail : Intelligent Complaint Management System",
+      "start_char": 65408,
+      "end_char": 65880
+    },
+    "170": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0162",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        45
+      ],
+      "chunk_index": 162,
+      "text": "ail : Intelligent Complaint Management System  \n \nDepartment of Machine Learning  \n \n \n \n \n45 \n \nPage 1 of 28 - Cover Page \nSubmission \nID \ntrn:oid:::3618:138803637 \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nSentrimail_Report.pdf \n BMS Institute of Technology, Bengaluru \n \n \nDocument Details \n \nSubmission \nID \ntrn:oid:::3618:138803637 \nSubmission Date \nMay 13, 2026, 4:34 PM GMT+5:30 \n \nDownload Date \nMay 13, 2026, 4:39 PM GMT+5:30 \n \nFile \nName \nSentrimail_Report.pdf \nFile Size \n287.0 KB",
+      "start_char": 65830,
+      "end_char": 66326
+    },
+    "171": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0163",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        45,
+        46,
+        47
+      ],
+      "chunk_index": 163,
+      "text": "rimail_Report.pdf \nFile Size \n287.0 KB \n \n \n \n \n \n26 Pages \n \n9,668 Words \n \n58,024 \nCharacters SentriMail : Intelligent Complaint Management System  \n \nDepartment of Machine Learning  \n \n \n \n \n46 \n \n \n \n \n \n \n \n \n \n \nPage 1 of 28 - Cover Page \nSubmission \nID \ntrn:oid:::3618:138803637 SentriMail : Intelligent Complaint Management System  \n \nDepartment of Machine Learning  \n \n \n \n \n47 \n \nPage 2 of 28 - AI Writing Overview \nSubmission \nID \ntrn:oid:::3618:138803637 \n \n \n \n*% detected as AI",
+      "start_char": 66276,
+      "end_char": 66769
+    },
+    "172": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0164",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        47
+      ],
+      "chunk_index": 164,
+      "text": "rn:oid:::3618:138803637 \n \n \n \n*% detected as AI \nAI detection includes the possibility of false positives. Although some text in this \nsubmission is likely AI generated, scores below the 20% threshold are not \nsurfaced because they have a higher likelihood of false positives. \n \n \n \nDisclaimer \nOur AI writing assessment is designed to help educators identify text that might be prepared by a generative AI tool. Our AI writing assessment may not always be accurate (i.e., our AI models",
+      "start_char": 66719,
+      "end_char": 67209
+    },
+    "173": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0165",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        47,
+        48
+      ],
+      "chunk_index": 165,
+      "text": "may not always be accurate (i.e., our AI models \nmay produce either false positive results or false negative results), so it should not be used as the sole basis for adverse actions against a student. It takes further scrutiny and human judgment \nin conjunction with an organization's application of its specific academic policies to determine whether any academic misconduct has occurred. SentriMail : Intelligent Complaint Management System  \n \nDepartment of Machine Learning  \n \n \n \n \n48",
+      "start_char": 67159,
+      "end_char": 67658
+    },
+    "174": {
+      "chunk_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0_chunk_0166",
+      "document_id": "a6ba6f9c-e887-462f-a3a3-70375e69aab0",
+      "document_name": "capstonproject.pdf",
+      "page_numbers": [
+        48
+      ],
+      "chunk_index": 166,
+      "text": "epartment of Machine Learning  \n \n \n \n \n48 \n \n \n \n \n \n \n \n \n \n \n \n \nPage 2 of 28 - AI Writing Overview \nSubmission \nID \ntrn:oid:::3618:138803637",
+      "start_char": 67608,
+      "end_char": 67752
     }
   },
   "doc_to_faiss_ids": {
@@ -96,6 +2159,178 @@
       4,
       5,
       6
+    ],
+    "ca9b2d86-bbd6-403b-af4c-8fdf402874d2": [
+      7,
+      8
+    ],
+    "a6ba6f9c-e887-462f-a3a3-70375e69aab0": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174
     ]
   }
 }

@@ -5,25 +5,34 @@ services:
     build:
       context: ./backend
       dockerfile: Dockerfile
+    container_name: documind-backend
     ports:
       - "8000:8000"
     environment:
+      - ENVIRONMENT=production
+      - LOG_LEVEL=INFO
       - HOST=0.0.0.0
       - PORT=8000
-      - CORS_ORIGINS=["http://localhost:5173", "http://localhost:3000"]
+      - MAX_UPLOAD_SIZE_MB=20
+      - EMBEDDING_MODEL_NAME=all-MiniLM-L6-v2
+      - RERANKER_MODEL_NAME=cross-encoder/ms-marco-MiniLM-L-6-v2
+      - LLM_PROVIDER=mock
     volumes:
-      - ./backend:/app
+      - ./backend/data:/app/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/api/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
 
   frontend:
     build:
       context: ./frontend
       dockerfile: Dockerfile
+    container_name: documind-frontend
     ports:
-      - "5173:5173"
-    environment:
-      - VITE_API_BASE_URL=http://localhost:8000
+      - "5173:80"
     depends_on:
       - backend
-    volumes:
-      - ./frontend:/app
-      - /app/node_modules
+    restart: unless-stopped

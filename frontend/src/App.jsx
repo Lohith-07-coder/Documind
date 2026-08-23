@@ -2,6 +2,7 @@ import React, { useState, useEffect, useCallback } from 'react';
 import Header from './components/Header';
 import DocumentUpload from './components/DocumentUpload';
 import SemanticSearch from './components/SemanticSearch';
+import ChatInterface from './components/ChatInterface';
 import { checkHealth } from './services/api';
 
 export function App() {
@@ -9,6 +10,7 @@ export function App() {
   const [healthData, setHealthData] = useState(null);
   const [errorMessage, setErrorMessage] = useState(null);
   const [lastUploadedDoc, setLastUploadedDoc] = useState(null);
+  const [isDevMode, setIsDevMode] = useState(false);
 
   const verifyBackend = useCallback(async () => {
     setStatus('checking');
@@ -31,15 +33,15 @@ export function App() {
 
   return (
     <div style={{ display: 'flex', flexDirection: 'column', minHeight: '100vh' }}>
-      <Header status={status} />
+      <Header status={status} isDevMode={isDevMode} setIsDevMode={setIsDevMode} />
 
       <main className="container" style={{ flex: 1 }}>
         <section style={{ textAlign: 'center', margin: '2.5rem 0 1.5rem 0' }}>
           <h2 style={{ fontSize: '2.25rem', fontWeight: 700, marginBottom: '0.75rem' }}>
-            Phase 3 & 4: Chunking, Embeddings & FAISS Vector Search
+            DocuMind AI Knowledge Assistant
           </h2>
-          <p style={{ color: 'var(--text-secondary)', maxWidth: '700px', margin: '0 auto', fontSize: '1.05rem' }}>
-            Upload PDFs to chunk text, generate 384-dim dense embeddings using <code>all-MiniLM-L6-v2</code>, index in FAISS vector store, and test semantic retrieval.
+          <p style={{ color: 'var(--text-secondary)', maxWidth: '750px', margin: '0 auto', fontSize: '1.05rem' }}>
+            Upload PDF documents, extract structured text, run hybrid vector/keyword retrieval, and ask natural language questions with grounded LLM answers and source citations.
           </p>
         </section>
 
@@ -112,13 +114,13 @@ export function App() {
             </div>
             <div className="card-body">
               <p style={{ marginBottom: '0.75rem' }}>
-                Phases 3 & 4 are active! Chunks & vector search are ready:
+                Production Pipeline Complete (Phases 1 - 10):
               </p>
               <ul style={{ paddingLeft: '1.2rem', color: 'var(--text-secondary)', fontSize: '0.875rem', lineHeight: '1.7' }}>
-                <li><strong>Phase 1-2 (Active):</strong> Ingestion & PyMuPDF Extraction</li>
-                <li><strong>Phase 3 (Active):</strong> Token-Aware Text Chunking</li>
-                <li><strong>Phase 4 (Active):</strong> Embeddings & FAISS Vector Search</li>
-                <li><strong>Phase 5 (Next):</strong> Basic LLM RAG Generation</li>
+                <li><strong>Ingestion & Chunking:</strong> PyMuPDF Page Text Extraction & Token-Aware Chunker</li>
+                <li><strong>Hybrid Retrieval:</strong> FAISS Dense Vector + BM25 Lexical Keyword Search + RRF</li>
+                <li><strong>Reranker & Generation:</strong> Cross-Encoder Reranker & Grounded LLM Provider</li>
+                <li><strong>Security & Hardening:</strong> Untrusted Data Prompt Defense & Request ID Tracing</li>
               </ul>
             </div>
           </div>
@@ -127,12 +129,15 @@ export function App() {
         {/* PDF Ingestion UI Component */}
         <DocumentUpload onDocumentIndexed={(doc) => setLastUploadedDoc(doc)} />
 
-        {/* Semantic Vector Search Debugging Component */}
-        <SemanticSearch currentDocument={lastUploadedDoc} />
+        {/* Interactive RAG Chat Interface Component */}
+        <ChatInterface currentDocument={lastUploadedDoc} isDevMode={isDevMode} />
+
+        {/* Developer Mode Debugging Component */}
+        {isDevMode && <SemanticSearch currentDocument={lastUploadedDoc} />}
       </main>
 
       <footer className="app-footer">
-        DocuMind AI Knowledge Assistant — Phase 3 & 4 Vector Search Active
+        DocuMind AI Knowledge Assistant — Production Architecture Active
       </footer>
     </div>
   );

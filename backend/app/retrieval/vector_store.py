@@ -39,6 +39,7 @@ class FAISSVectorStore:
     def add_chunks(self, chunks: List[Dict[str, Any]], embeddings: np.ndarray) -> int:
         """
         Adds text chunks and their vector embeddings to the FAISS index and metadata registry.
+        Handles re-uploads of documents cleanly by purging previous vectors for existing document_name or document_id.
 
         Args:
             chunks (List[Dict[str, Any]]): List of chunk metadata objects.
@@ -59,11 +60,14 @@ class FAISSVectorStore:
         # Ensure float32 contiguous array
         embeddings_f32 = np.ascontiguousarray(embeddings, dtype=np.float32)
 
-        # Check for re-uploads of existing document_id and handle clean replacement
-        doc_ids = {c["document_id"] for c in chunks}
+        # Check for re-uploads of existing document_name or document_id and purge previous entries
+        doc_names = {c.get("document_name") for c in chunks if c.get("document_name")}
+        for doc_name in doc_names:
+            self.remove_document_by_name(doc_name)
+
+        doc_ids = {c.get("document_id") for c in chunks if c.get("document_id")}
         for doc_id in doc_ids:
             if doc_id in self.doc_to_faiss_ids:
-                logger.info(f"Re-upload detected for document_id '{doc_id}'. Clearing previous vectors.")
                 self.remove_document(doc_id)
 
         start_faiss_id = self.index.ntotal
@@ -80,6 +84,23 @@ class FAISSVectorStore:
 
         logger.info(f"Added {len(chunks)} chunks to FAISS vector index (Total vectors: {self.index.ntotal}).")
         return len(chunks)
+
+    def remove_document_by_name(self, document_name: str) -> None:
+        """
+        Removes all vectors and metadata associated with a specific document_name (e.g. on re-upload).
+        """
+        if not document_name or self.index.ntotal == 0:
+            return
+
+        matching_doc_ids = set()
+        for chunk in self.id_to_metadata.values():
+            if chunk.get("document_name") == document_name:
+                matching_doc_ids.add(chunk.get("document_id"))
+
+        for doc_id in matching_doc_ids:
+            if doc_id:
+                logger.info(f"Purging existing vectors for document_name '{document_name}' (doc_id: '{doc_id}').")
+                self.remove_document(doc_id)
 
     def remove_document(self, document_id: str) -> None:
         """
@@ -151,11 +172,13 @@ class FAISSVectorStore:
         query_matrix = np.ascontiguousarray(query_vector, dtype=np.float32)
 
         # Retrieve extra items if filtering by document_id
-        fetch_k = min(top_k * 5 if document_id else top_k, self.index.ntotal)
+        fetch_k = min(top_k * 5 if document_id else top_k * 2, self.index.ntotal)
 
         distances, indices = self.index.search(query_matrix, fetch_k)
 
         results: List[Dict[str, Any]] = []
+        seen_keys = set()
+
         for score, faiss_id in zip(distances[0], indices[0]):
             faiss_id = int(faiss_id)
             if faiss_id < 0 or faiss_id not in self.id_to_metadata:
@@ -165,6 +188,13 @@ class FAISSVectorStore:
 
             if document_id and chunk_meta["document_id"] != document_id:
                 continue
+
+            # Deduplicate by logical chunk text key
+            norm_text = " ".join(chunk_meta["text"].strip().lower().split())
+            chunk_key = f"{chunk_meta['document_name']}::{norm_text}"
+            if chunk_key in seen_keys:
+                continue
+            seen_keys.add(chunk_key)
 
             results.append({
                 "score": round(float(score), 4),

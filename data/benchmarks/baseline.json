@@ -1,0 +1,99 @@
+{
+  "timestamp": "2026-08-23T10:14:39Z",
+  "dataset_size": 35,
+  "document_name": "eval_capstone.pdf",
+  "retrieval_comparison": {
+    "vector": {
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "mrr": 0.95,
+      "precision_at_3": 0.6111,
+      "precision_at_5": 0.5133,
+      "p50_latency_ms": 10.41,
+      "p95_latency_ms": 23.38
+    },
+    "bm25": {
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "mrr": 0.8944,
+      "precision_at_3": 0.5333,
+      "precision_at_5": 0.5222,
+      "p50_latency_ms": 0.23,
+      "p95_latency_ms": 0.31
+    },
+    "hybrid": {
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "mrr": 0.95,
+      "precision_at_3": 0.6,
+      "precision_at_5": 0.5,
+      "p50_latency_ms": 10.67,
+      "p95_latency_ms": 12.28
+    },
+    "hybrid_reranked": {
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "recall_at_10": 1.0,
+      "mrr": 0.9667,
+      "precision_at_3": 0.6333,
+      "precision_at_5": 0.4867,
+      "p50_latency_ms": 143.37,
+      "p95_latency_ms": 166.65
+    }
+  },
+  "generation_evaluation": {
+    "faithfulness": 0.5667,
+    "answer_relevance": 0.5667,
+    "citation_accuracy": 0.8333,
+    "hallucination_refusal_rate": 1.0,
+    "p50_latency_ms": 143.87,
+    "p95_latency_ms": 150.17
+  },
+  "latency_breakdown": {
+    "ingestion_ms": 7436.34,
+    "extraction_ms": 14.43,
+    "embedding_ms": 7419.22,
+    "faiss_search": {
+      "mean": 11.88,
+      "min": 10.56,
+      "max": 16.73,
+      "p50": 10.92,
+      "p95": 15.1
+    },
+    "bm25_search": {
+      "mean": 0.33,
+      "min": 0.25,
+      "max": 0.4,
+      "p50": 0.33,
+      "p95": 0.39
+    },
+    "rrf_fusion": {
+      "mean": 0.11,
+      "min": 0.09,
+      "max": 0.14,
+      "p50": 0.1,
+      "p95": 0.13
+    },
+    "reranking": {
+      "mean": 131.97,
+      "min": 121.41,
+      "max": 156.61,
+      "p50": 130.3,
+      "p95": 147.97
+    },
+    "generation": {
+      "mean": 144.09,
+      "min": 136.15,
+      "max": 153.72,
+      "p50": 143.87,
+      "p95": 150.17
+    }
+  },
+  "failure_summary": {
+    "total_retrieval_failures": 0,
+    "total_generation_failures": 18
+  }
+}

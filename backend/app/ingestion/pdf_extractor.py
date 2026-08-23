@@ -10,6 +10,7 @@ class PDFExtractionError(Exception):
 def extract_pdf_text(pdf_bytes: bytes, filename: str) -> Dict[str, Any]:
     """
     Extracts text page-by-page from a PDF byte stream using PyMuPDF (fitz).
+    Validates PDF header signature and structure before processing.
 
     Args:
         pdf_bytes (bytes): Raw binary content of the PDF file.
@@ -19,15 +20,19 @@ def extract_pdf_text(pdf_bytes: bytes, filename: str) -> Dict[str, Any]:
         Dict[str, Any]: Structured dictionary containing document metadata and page text.
 
     Raises:
-        PDFExtractionError: If the PDF stream is invalid, empty, or corrupted.
+        PDFExtractionError: If the PDF stream is invalid, empty, corrupted, or lacks %PDF- header.
     """
     if not pdf_bytes or len(pdf_bytes) == 0:
         raise PDFExtractionError("PDF file content is empty.")
 
+    # Validate PDF magic header signature in first 1024 bytes
+    if b"%PDF-" not in pdf_bytes[:1024]:
+        raise PDFExtractionError("Corrupted or invalid PDF structure. Missing '%PDF-' header signature.")
+
     try:
         doc = fitz.open(stream=pdf_bytes, filetype="pdf")
     except Exception as e:
-        raise PDFExtractionError(f"Failed to parse PDF document. File may be corrupted or invalid: {str(e)}")
+        raise PDFExtractionError(f"Failed to parse PDF document. File may be corrupted or encrypted: {str(e)}")
 
     try:
         page_count = len(doc)

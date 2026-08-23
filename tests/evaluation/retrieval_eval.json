@@ -1,0 +1,107 @@
+[
+  {
+    "id": "eval_001",
+    "question": "What is Retrieval-Augmented Generation (RAG)?",
+    "expected_document": "rag_architecture_guide.pdf",
+    "expected_page": 1,
+    "expected_keywords": ["grounding", "retrieval", "generation", "source context"]
+  },
+  {
+    "id": "eval_002",
+    "question": "Which Python library is used for page-by-page text extraction?",
+    "expected_document": "rag_architecture_guide.pdf",
+    "expected_page": 1,
+    "expected_keywords": ["PyMuPDF", "fitz", "extraction"]
+  },
+  {
+    "id": "eval_003",
+    "question": "What embedding model is used for dense vector generation?",
+    "expected_document": "rag_architecture_guide.pdf",
+    "expected_page": 2,
+    "expected_keywords": ["all-MiniLM-L6-v2", "SentenceTransformers", "384"]
+  },
+  {
+    "id": "eval_004",
+    "question": "What index structure is used in FAISS for Cosine Similarity search?",
+    "expected_document": "rag_architecture_guide.pdf",
+    "expected_page": 2,
+    "expected_keywords": ["IndexFlatIP", "Inner Product", "Cosine"]
+  },
+  {
+    "id": "eval_005",
+    "question": "How does Reciprocal Rank Fusion (RRF) combine vector and keyword ranks?",
+    "expected_document": "rag_architecture_guide.pdf",
+    "expected_page": 3,
+    "expected_keywords": ["RRF", "smoothing", "rank_m", "formula"]
+  },
+  {
+    "id": "eval_006",
+    "question": "What parameters control text chunking in DocuMind?",
+    "expected_document": "rag_architecture_guide.pdf",
+    "expected_page": 3,
+    "expected_keywords": ["CHUNK_SIZE", "CHUNK_OVERLAP", "500", "50"]
+  },
+  {
+    "id": "eval_007",
+    "question": "What algorithm is used for sparse lexical keyword search?",
+    "expected_document": "rag_architecture_guide.pdf",
+    "expected_page": 4,
+    "expected_keywords": ["BM25", "BM25Okapi", "tokenization"]
+  },
+  {
+    "id": "eval_008",
+    "question": "What is the maximum context chunk size sent to the LLM?",
+    "expected_document": "rag_architecture_guide.pdf",
+    "expected_page": 4,
+    "expected_keywords": ["MAX_CONTEXT_CHUNKS", "5"]
+  },
+  {
+    "id": "eval_009",
+    "question": "How does DocuMind handle low relevance retrieval scores?",
+    "expected_document": "rag_architecture_guide.pdf",
+    "expected_page": 5,
+    "expected_keywords": ["SIMILARITY_THRESHOLD", "refusal", "0.20"]
+  },
+  {
+    "id": "eval_010",
+    "question": "What format is used for source citations in LLM responses?",
+    "expected_document": "rag_architecture_guide.pdf",
+    "expected_page": 5,
+    "expected_keywords": ["Source", "page_numbers", "chunk_id"]
+  },
+  {
+    "id": "eval_011",
+    "question": "Which FastAPI endpoint handles RAG question answering?",
+    "expected_document": "rag_architecture_guide.pdf",
+    "expected_page": 6,
+    "expected_keywords": ["POST /api/query", "QueryRequest"]
+  },
+  {
+    "id": "eval_012",
+    "question": "Where are FAISS vector store files persisted on disk?",
+    "expected_document": "rag_architecture_guide.pdf",
+    "expected_page": 6,
+    "expected_keywords": ["data/vector_store", "index.faiss", "metadata.json"]
+  },
+  {
+    "id": "eval_013",
+    "question": "What temperature setting is configured for LLM answer generation?",
+    "expected_document": "rag_architecture_guide.pdf",
+    "expected_page": 7,
+    "expected_keywords": ["0.0", "deterministic", "factual"]
+  },
+  {
+    "id": "eval_014",
+    "question": "How are duplicate document uploads handled in vector store?",
+    "expected_document": "rag_architecture_guide.pdf",
+    "expected_page": 7,
+    "expected_keywords": ["remove_document", "clean rebuild", "isolation"]
+  },
+  {
+    "id": "eval_015",
+    "question": "What CORS origins are allowed by the backend FastAPI settings?",
+    "expected_document": "rag_architecture_guide.pdf",
+    "expected_page": 8,
+    "expected_keywords": ["localhost:5173", "127.0.0.1:5173"]
+  }
+]

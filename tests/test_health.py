@@ -8,6 +8,7 @@ if str(backend_dir) not in sys.path:
     sys.path.insert(0, str(backend_dir))
 
 from app.main import app  # noqa: E402
+from app.config import settings  # noqa: E402
 
 client = TestClient(app)
 
@@ -18,4 +19,4 @@ def test_health_endpoint():
     data = response.json()
     assert data["status"] == "healthy"
     assert data["service"] == "DocuMind"
-    assert data["version"] == "0.1.0"
+    assert data["version"] == settings.VERSION
