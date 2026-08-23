@@ -420,6 +420,12 @@ def perform_rag_query(query_req: QueryRequest) -> QueryResponse:
 
         unique_count = len(retrieved_citations)
 
+        rerank_summary_lines = [
+            f"  [{i+1}] {c.get('document_name')} | Pg {c.get('page_numbers')} | Chunk: {c.get('chunk_id')} | Rerank: {c.get('rerank_score')} | RRF: {c.get('retrieval_score', c.get('score'))}"
+            for i, c in enumerate(retrieved_chunks[:3])
+        ]
+        rerank_summary_str = "\n".join(rerank_summary_lines)
+
         # Backend RAG Debug Logging
         logger.info(f"""
 =================== RAG QUERY DEBUG LOG ===================
@@ -428,7 +434,7 @@ RETRIEVAL METHOD: {method}
 RETRIEVED CHUNKS COUNT: {len(retrieved_chunks)}
 UNIQUE RETRIEVED CHUNKS COUNT: {unique_count}
 RERANKED TOP RESULTS:
-{"".join([f"  [{i+1}] {c.get('document_name')} | Pg {c.get('page_numbers')} | Chunk: {c.get('chunk_id')} | Rerank: {c.get('rerank_score')} | RRF: {c.get('retrieval_score', c.get('score'))}\n" for i, c in enumerate(retrieved_chunks[:3])])}
+{rerank_summary_str}
 FINAL CONTEXT SENT TO LLM:
 {context_str[:400]}...
 FINAL PROMPT USER PORTION:
