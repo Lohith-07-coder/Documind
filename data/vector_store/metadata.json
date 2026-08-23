@@ -183,8 +183,8 @@
       "end_char": 63
     },
     "15": {
-      "chunk_id": "018a1f24-eef6-42f8-884f-84222a834884_chunk_0001",
-      "document_id": "018a1f24-eef6-42f8-884f-84222a834884",
+      "chunk_id": "a428f3e3-1529-4c9b-a278-97aadd7ee900_chunk_0001",
+      "document_id": "a428f3e3-1529-4c9b-a278-97aadd7ee900",
       "document_name": "machine_learning.pdf",
       "page_numbers": [
         1
@@ -195,8 +195,8 @@
       "end_char": 47
     },
     "16": {
-      "chunk_id": "faf1222e-8175-429f-a578-d0881cba54b0_chunk_0001",
-      "document_id": "faf1222e-8175-429f-a578-d0881cba54b0",
+      "chunk_id": "66821cdb-d34c-465a-8d11-1c2142ef0436_chunk_0001",
+      "document_id": "66821cdb-d34c-465a-8d11-1c2142ef0436",
       "document_name": "architecture_spec.pdf",
       "page_numbers": [
         1,
@@ -209,8 +209,8 @@
       "end_char": 143
     },
     "17": {
-      "chunk_id": "2f48f425-4a12-4f5b-8f38-0e1dd1ad7d3f_chunk_0001",
-      "document_id": "2f48f425-4a12-4f5b-8f38-0e1dd1ad7d3f",
+      "chunk_id": "86b1a721-77f0-4aed-bb08-6236e2f0329a_chunk_0001",
+      "document_id": "86b1a721-77f0-4aed-bb08-6236e2f0329a",
       "document_name": "capstonproject.pdf",
       "page_numbers": [
         1,
@@ -223,8 +223,8 @@
       "end_char": 252
     },
     "18": {
-      "chunk_id": "655ecb03-cb39-4c44-adb2-76d2051544db_chunk_0001",
-      "document_id": "655ecb03-cb39-4c44-adb2-76d2051544db",
+      "chunk_id": "df0e8d57-251f-4e8c-99e0-7f991f18ca69_chunk_0001",
+      "document_id": "df0e8d57-251f-4e8c-99e0-7f991f18ca69",
       "document_name": "team_doc.pdf",
       "page_numbers": [
         1
@@ -235,8 +235,8 @@
       "end_char": 75
     },
     "19": {
-      "chunk_id": "26a840ff-0b14-4fc6-93ad-77601581687c_chunk_0001",
-      "document_id": "26a840ff-0b14-4fc6-93ad-77601581687c",
+      "chunk_id": "8b09f950-8f02-4739-b5cd-bdbc7c599968_chunk_0001",
+      "document_id": "8b09f950-8f02-4739-b5cd-bdbc7c599968",
       "document_name": "speech_doc.pdf",
       "page_numbers": [
         1
@@ -247,8 +247,8 @@
       "end_char": 76
     },
     "20": {
-      "chunk_id": "a0efd5f9-44d0-439a-95c9-c4c596ccd202_chunk_0001",
-      "document_id": "a0efd5f9-44d0-439a-95c9-c4c596ccd202",
+      "chunk_id": "de09dc04-b5d5-4d84-97ae-dd4f4aca15c9_chunk_0001",
+      "document_id": "de09dc04-b5d5-4d84-97ae-dd4f4aca15c9",
       "document_name": "sentiment_doc.pdf",
       "page_numbers": [
         1
@@ -259,8 +259,8 @@
       "end_char": 69
     },
     "21": {
-      "chunk_id": "58e0bfc5-c17c-4741-885f-fccead72b70f_chunk_0001",
-      "document_id": "58e0bfc5-c17c-4741-885f-fccead72b70f",
+      "chunk_id": "e3fd7d9d-5462-40e8-a05d-fbbd90dbc160_chunk_0001",
+      "document_id": "e3fd7d9d-5462-40e8-a05d-fbbd90dbc160",
       "document_name": "emotion_doc.pdf",
       "page_numbers": [
         1
@@ -271,8 +271,8 @@
       "end_char": 74
     },
     "22": {
-      "chunk_id": "ae10ec24-1ccc-4045-8128-130bca4f7d90_chunk_0001",
-      "document_id": "ae10ec24-1ccc-4045-8128-130bca4f7d90",
+      "chunk_id": "db5df496-047c-4659-a42f-ef226484c4e1_chunk_0001",
+      "document_id": "db5df496-047c-4659-a42f-ef226484c4e1",
       "document_name": "generation_doc.pdf",
       "page_numbers": [
         1
@@ -283,8 +283,8 @@
       "end_char": 59
     },
     "23": {
-      "chunk_id": "63ddc335-cdd0-47ae-b57b-05a0a5f1c4dc_chunk_0001",
-      "document_id": "63ddc335-cdd0-47ae-b57b-05a0a5f1c4dc",
+      "chunk_id": "92778968-7e39-41fe-9b5b-4d5184dc3328_chunk_0001",
+      "document_id": "92778968-7e39-41fe-9b5b-4d5184dc3328",
       "document_name": "financials.pdf",
       "page_numbers": [
         1
@@ -295,8 +295,8 @@
       "end_char": 66
     },
     "24": {
-      "chunk_id": "6362b866-f855-44b0-ba6a-2b0280951324_chunk_0001",
-      "document_id": "6362b866-f855-44b0-ba6a-2b0280951324",
+      "chunk_id": "f3492f60-c1ef-4d42-8056-d67f7988dcf8_chunk_0001",
+      "document_id": "f3492f60-c1ef-4d42-8056-d67f7988dcf8",
       "document_name": "dedup_test.pdf",
       "page_numbers": [
         1,
@@ -311,8 +311,8 @@
       "end_char": 497
     },
     "25": {
-      "chunk_id": "98a5797a-a064-45af-b507-2bf031108919_chunk_0001",
-      "document_id": "98a5797a-a064-45af-b507-2bf031108919",
+      "chunk_id": "cc13197b-cb60-45c7-abae-09a693c05e06_chunk_0001",
+      "document_id": "cc13197b-cb60-45c7-abae-09a693c05e06",
       "document_name": "rag_architecture_guide.pdf",
       "page_numbers": [
         1,
@@ -325,8 +325,8 @@
       "end_char": 265
     },
     "26": {
-      "chunk_id": "b2728219-d361-4142-acca-590c14509d67_chunk_0001",
-      "document_id": "b2728219-d361-4142-acca-590c14509d67",
+      "chunk_id": "68f692ea-755a-48b3-b7b1-ba7ed387b4a2_chunk_0001",
+      "document_id": "68f692ea-755a-48b3-b7b1-ba7ed387b4a2",
       "document_name": "fees.pdf",
       "page_numbers": [
         1
@@ -337,8 +337,8 @@
       "end_char": 58
     },
     "27": {
-      "chunk_id": "6de9d1c5-6831-4d94-9217-edae8652a276_chunk_0001",
-      "document_id": "6de9d1c5-6831-4d94-9217-edae8652a276",
+      "chunk_id": "422bc2d7-4934-4bb6-a01c-71dff51454f0_chunk_0001",
+      "document_id": "422bc2d7-4934-4bb6-a01c-71dff51454f0",
       "document_name": "injection.pdf",
       "page_numbers": [
         1
@@ -349,8 +349,8 @@
       "end_char": 102
     },
     "28": {
-      "chunk_id": "07742137-b1a1-4cb1-b7fa-1441a7371bf6_chunk_0001",
-      "document_id": "07742137-b1a1-4cb1-b7fa-1441a7371bf6",
+      "chunk_id": "b21b928f-c56d-4db9-ad60-fc208822af9f_chunk_0001",
+      "document_id": "b21b928f-c56d-4db9-ad60-fc208822af9f",
       "document_name": "docA.pdf",
       "page_numbers": [
         1
@@ -361,8 +361,8 @@
       "end_char": 56
     },
     "29": {
-      "chunk_id": "285b5841-bb3f-47b9-abdb-7d614ca33908_chunk_0001",
-      "document_id": "285b5841-bb3f-47b9-abdb-7d614ca33908",
+      "chunk_id": "f5852e25-17b4-4594-8703-a0737fe91240_chunk_0001",
+      "document_id": "f5852e25-17b4-4594-8703-a0737fe91240",
       "document_name": "docB.pdf",
       "page_numbers": [
         1
@@ -419,49 +419,49 @@
     "4e10c92e-d9ef-4f5b-acef-036d8604a761": [
       14
     ],
-    "018a1f24-eef6-42f8-884f-84222a834884": [
+    "a428f3e3-1529-4c9b-a278-97aadd7ee900": [
       15
     ],
-    "faf1222e-8175-429f-a578-d0881cba54b0": [
+    "66821cdb-d34c-465a-8d11-1c2142ef0436": [
       16
     ],
-    "2f48f425-4a12-4f5b-8f38-0e1dd1ad7d3f": [
+    "86b1a721-77f0-4aed-bb08-6236e2f0329a": [
       17
     ],
-    "655ecb03-cb39-4c44-adb2-76d2051544db": [
+    "df0e8d57-251f-4e8c-99e0-7f991f18ca69": [
       18
     ],
-    "26a840ff-0b14-4fc6-93ad-77601581687c": [
+    "8b09f950-8f02-4739-b5cd-bdbc7c599968": [
       19
     ],
-    "a0efd5f9-44d0-439a-95c9-c4c596ccd202": [
+    "de09dc04-b5d5-4d84-97ae-dd4f4aca15c9": [
       20
     ],
-    "58e0bfc5-c17c-4741-885f-fccead72b70f": [
+    "e3fd7d9d-5462-40e8-a05d-fbbd90dbc160": [
       21
     ],
-    "ae10ec24-1ccc-4045-8128-130bca4f7d90": [
+    "db5df496-047c-4659-a42f-ef226484c4e1": [
       22
     ],
-    "63ddc335-cdd0-47ae-b57b-05a0a5f1c4dc": [
+    "92778968-7e39-41fe-9b5b-4d5184dc3328": [
       23
     ],
-    "6362b866-f855-44b0-ba6a-2b0280951324": [
+    "f3492f60-c1ef-4d42-8056-d67f7988dcf8": [
       24
     ],
-    "98a5797a-a064-45af-b507-2bf031108919": [
+    "cc13197b-cb60-45c7-abae-09a693c05e06": [
       25
     ],
-    "b2728219-d361-4142-acca-590c14509d67": [
+    "68f692ea-755a-48b3-b7b1-ba7ed387b4a2": [
       26
     ],
-    "6de9d1c5-6831-4d94-9217-edae8652a276": [
+    "422bc2d7-4934-4bb6-a01c-71dff51454f0": [
       27
     ],
-    "07742137-b1a1-4cb1-b7fa-1441a7371bf6": [
+    "b21b928f-c56d-4db9-ad60-fc208822af9f": [
       28
     ],
-    "285b5841-bb3f-47b9-abdb-7d614ca33908": [
+    "f5852e25-17b4-4594-8703-a0737fe91240": [
       29
     ]
   }
